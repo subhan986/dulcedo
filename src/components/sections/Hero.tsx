@@ -38,8 +38,8 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Central Large Image Container with Crossfade - Made smaller per request */}
-        <div className="relative w-[65vw] md:w-[30vw] lg:w-[22vw] aspect-[3/4] overflow-hidden shadow-[0_0_80px_rgba(0,0,0,0.9)] border border-white/5 bg-neutral-900 group">
+        {/* Central Image Container with Crossfade - Adjusted to 9:16 and smaller width */}
+        <div className="relative w-[50vw] md:w-[20vw] lg:w-[15vw] aspect-[9/16] overflow-hidden shadow-[0_0_100px_rgba(0,0,0,1)] border border-white/5 bg-neutral-900 group">
           {heroImages.map((img, index) => (
             <div
               key={img?.id}
@@ -73,7 +73,7 @@ export default function Hero() {
       </div>
       
       {/* Mobile Branding Support */}
-      <div className="lg:hidden mt-10 flex items-center justify-between w-full max-w-[65vw]">
+      <div className="lg:hidden mt-10 flex items-center justify-between w-full max-w-[50vw]">
         <span className="font-editorial text-[9px] tracking-[0.4em] text-primary font-bold">EST. 2008</span>
         <span className="font-editorial text-[9px] tracking-[0.4em] text-primary font-bold uppercase">Dulcedo®</span>
       </div>
