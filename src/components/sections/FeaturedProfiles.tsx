@@ -18,9 +18,21 @@ const PROFILES = [
 export default function FeaturedProfiles() {
   return (
     <section className="bg-background pt-16 pb-32 overflow-hidden">
-      <div className="container mx-auto px-6 max-w-7xl">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-16 items-start">
-          
+      <div className="container mx-auto px-6 max-w-[1600px]">
+        {/* Editorial Heading */}
+        <div className="relative w-full flex flex-col items-center justify-center mb-24">
+          <div className="absolute w-full h-[1.5px] bg-black/15 top-1/2 -translate-y-1/2 z-0" />
+          <div className="relative z-10 flex flex-col items-center justify-center bg-background px-8">
+            <span className="font-script text-[4vw] md:text-[3vw] lg:text-[2.2vw] text-black italic lowercase leading-none -mb-[0.6em] z-20">
+              Featured
+            </span>
+            <h2 className="font-editorial font-black text-[10vw] md:text-[8vw] lg:text-[6.5vw] leading-none tracking-tighter uppercase text-black">
+              PROFILES
+            </h2>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-20 items-start">
           {/* Row 1 */}
           <ProfileCard profile={PROFILES[0]} />
           <ProfileCard profile={PROFILES[1]} />
@@ -29,7 +41,7 @@ export default function FeaturedProfiles() {
           {/* Row 2 */}
           <ProfileCard profile={PROFILES[3]} />
           <div className="h-full flex items-center justify-center py-20">
-            <p className="text-[11px] font-black font-editorial tracking-[0.02em] leading-relaxed text-black max-w-[220px] text-center uppercase">
+            <p className="text-[12px] md:text-[14px] font-black font-editorial tracking-[0.02em] leading-relaxed text-black max-w-[280px] text-center uppercase">
               Dulcedo® crafts career-defining strategies that turn individuality into sustained success.
             </p>
           </div>
@@ -49,25 +61,24 @@ function ProfileCard({ profile }: { profile: any }) {
   const img = PlaceHolderImages.find((p) => p.id === profile.id);
   
   const aspectClass = profile.type === 'large' ? 'aspect-[2/3]' : profile.type === 'medium' ? 'aspect-[4/5]' : 'aspect-[3/4]';
-  const widthClass = profile.type === 'large' ? 'w-full' : 'w-[90%] mx-auto';
 
   return (
-    <div className={`flex flex-col group cursor-pointer ${widthClass}`}>
-      <div className="flex justify-between items-start mb-3">
-        <h3 className="font-editorial font-black text-[10px] tracking-tight uppercase">
+    <div className="flex flex-col group cursor-pointer w-full">
+      <div className="flex justify-between items-start mb-4">
+        <h3 className="font-editorial font-black text-[11px] md:text-[12px] tracking-tight uppercase">
           {profile.name}
         </h3>
         <div className="flex flex-col items-end">
-          <span className="font-editorial font-black text-[7px] tracking-tight text-black/40 uppercase leading-none mb-1">
+          <span className="font-editorial font-black text-[8px] tracking-tight text-black/40 uppercase leading-none mb-1">
             SOCIAL REACH
           </span>
-          <span className="font-editorial font-black text-[10px] tracking-tight text-black uppercase leading-none">
+          <span className="font-editorial font-black text-[11px] md:text-[12px] tracking-tight text-black uppercase leading-none">
             {profile.reach}
           </span>
         </div>
       </div>
 
-      <div className={`relative ${aspectClass} overflow-hidden bg-neutral-200`}>
+      <div className={`relative ${aspectClass} overflow-hidden bg-neutral-200 border border-black/5`}>
         <Image
           src={img?.imageUrl || "https://picsum.photos/seed/talent/600/800"}
           alt={profile.name}
