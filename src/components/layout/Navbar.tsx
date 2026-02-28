@@ -36,6 +36,9 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", controlNavbar);
   }, [lastScrollY]);
 
+  const textColor = isAtTop ? "text-primary" : "text-black";
+  const iconColor = isAtTop ? "text-primary" : "text-black/40 hover:text-black";
+
   return (
     <nav 
       className={cn(
@@ -47,36 +50,39 @@ export default function Navbar() {
       <div className="w-full flex h-20 md:h-24 items-center justify-between px-6 md:px-10 lg:px-16">
         {/* Left Navigation */}
         <div className="flex items-center space-x-6 md:space-x-10">
-          <Link href="#" className="font-editorial text-[11px] font-black tracking-[0.1em] text-black hover:text-primary transition-colors uppercase">
+          <Link href="#" className={cn("font-editorial text-[11px] font-black tracking-[0.1em] transition-colors uppercase", textColor, !isAtTop && "hover:text-primary")}>
             Talents
           </Link>
-          <Link href="#" className="font-editorial text-[11px] font-black tracking-[0.1em] text-black hover:text-primary transition-colors uppercase">
+          <Link href="#" className={cn("font-editorial text-[11px] font-black tracking-[0.1em] transition-colors uppercase", textColor, !isAtTop && "hover:text-primary")}>
             Models
           </Link>
-          <Link href="#" className="font-editorial text-[11px] font-black tracking-[0.1em] text-black hover:text-primary transition-colors uppercase">
+          <Link href="#" className={cn("font-editorial text-[11px] font-black tracking-[0.1em] transition-colors uppercase", textColor, !isAtTop && "hover:text-primary")}>
             Agency
           </Link>
-          <Link href="#" className="font-editorial text-[11px] font-black tracking-[0.1em] text-black hover:text-primary transition-colors uppercase">
+          <Link href="#" className={cn("font-editorial text-[11px] font-black tracking-[0.1em] transition-colors uppercase", textColor, !isAtTop && "hover:text-primary")}>
             Blog
           </Link>
-          <button className="text-black/40 hover:text-black transition-colors pl-2">
+          <button className={cn("transition-colors pl-2", iconColor)}>
             <Search className="h-4 w-4" />
           </button>
         </div>
 
         {/* Center Logo */}
         <Link href="/" className="absolute left-1/2 -translate-x-1/2">
-          <span className="text-2xl md:text-3xl font-light tracking-tight text-black font-serif uppercase">
+          <span className={cn(
+            "text-2xl md:text-3xl font-light tracking-tight font-serif uppercase transition-colors duration-500",
+            isAtTop ? "text-primary" : "text-black"
+          )}>
             DULCEDO
           </span>
         </Link>
 
         {/* Right Navigation */}
         <div className="flex items-center space-x-6 md:space-x-10">
-          <Link href="#" className="font-editorial text-[11px] font-black tracking-[0.1em] text-black hover:text-primary transition-colors uppercase">
+          <Link href="#" className={cn("font-editorial text-[11px] font-black tracking-[0.1em] transition-colors uppercase", textColor, !isAtTop && "hover:text-primary")}>
             Contact
           </Link>
-          <div className="flex items-center space-x-2 font-editorial text-[11px] font-black tracking-[0.1em] text-black hover:text-primary cursor-pointer transition-colors uppercase">
+          <div className={cn("flex items-center space-x-2 font-editorial text-[11px] font-black tracking-[0.1em] cursor-pointer transition-colors uppercase", textColor, !isAtTop && "hover:text-primary")}>
             <span>My Cast (0)</span>
             <Plus className="h-3 w-3" />
           </div>
