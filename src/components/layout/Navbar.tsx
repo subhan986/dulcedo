@@ -7,7 +7,7 @@ import { Search, Plus } from "lucide-react";
 export default function Navbar() {
   return (
     <nav className="absolute top-0 z-50 w-full bg-transparent">
-      <div className="container mx-auto flex h-24 md:h-32 items-center justify-between px-6 lg:px-10">
+      <div className="container mx-auto flex h-24 md:h-32 items-center justify-between pl-6 lg:pl-10 pr-4 lg:pr-6">
         {/* Left Navigation */}
         <div className="flex items-center space-x-6 md:space-x-10">
           <Link href="#" className="font-body text-[13px] md:text-[14px] tracking-wide text-primary/90 hover:text-white transition-colors">
