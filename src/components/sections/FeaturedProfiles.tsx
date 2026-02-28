@@ -15,12 +15,12 @@ const PROFILES = [
 
 export default function FeaturedProfiles() {
   return (
-    <section className="bg-white py-32 overflow-hidden">
+    <section className="bg-white pt-16 pb-32 overflow-hidden">
       <div className="container mx-auto px-6">
-        {/* Editorial Heading Structure - Exact Match to Reference */}
-        <div className="relative w-full flex flex-col items-center justify-center mb-32">
-          {/* Horizontal line centered vertically */}
-          <div className="absolute top-[55%] left-[-10vw] right-[-10vw] h-[1px] bg-black/10 z-0" />
+        {/* Editorial Heading Structure */}
+        <div className="relative w-full flex flex-col items-center justify-center mb-24">
+          {/* Prominent horizontal line */}
+          <div className="absolute top-[55%] left-[-20vw] right-[-20vw] h-[1.5px] bg-black/20 z-0" />
           
           <div className="relative z-10 flex flex-col items-center">
             <span className="font-serif italic text-[10vw] md:text-[8vw] lg:text-[6vw] text-black leading-none -mb-[0.15em] z-20">
@@ -38,7 +38,7 @@ export default function FeaturedProfiles() {
             const img = PlaceHolderImages.find((p) => p.id === profile.id);
             return (
               <div key={i} className="flex flex-col group cursor-pointer">
-                {/* Profile Header: Info above image - Precise Editorial Weights */}
+                {/* Profile Header */}
                 <div className="flex justify-between items-end mb-4 border-b border-black/10 pb-4">
                   <div className="flex flex-col">
                     <h3 className="font-editorial font-black text-[13px] tracking-tight uppercase">

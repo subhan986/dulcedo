@@ -18,7 +18,7 @@ export default function TalentCategories() {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
 
   return (
-    <section className="bg-white py-64 md:py-80 relative overflow-hidden flex flex-col items-center justify-center min-h-[100vh]">
+    <section className="bg-white pt-64 pb-20 md:pt-80 md:pb-32 relative overflow-hidden flex flex-col items-center justify-center min-h-[80vh]">
       
       <div className="container mx-auto px-6 relative flex flex-col items-center justify-center">
         {/* Categories Stack */}
@@ -77,7 +77,7 @@ export default function TalentCategories() {
             ))}
           </div>
 
-          {/* Minimal Agency Statement - Updated to exact reference text */}
+          {/* Minimal Agency Statement */}
           <div className="mt-24 px-6 text-center max-w-[800px]">
             <p className="text-[10px] md:text-[11px] font-black font-editorial tracking-[0.2em] uppercase leading-tight text-black">
               DULCEDO® IS A FULL-SERVICE TALENT MANAGEMENT AGENCY WITH TEAMS AND OFFICES<br className="hidden md:block" />
