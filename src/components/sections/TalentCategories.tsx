@@ -28,7 +28,10 @@ export default function TalentCategories() {
   }, []);
 
   return (
-    <section className="bg-[#f2f2f2] py-40 relative overflow-hidden flex flex-col items-center justify-center">
+    <section className="bg-[#f2f2f2] py-60 relative overflow-hidden flex flex-col items-center justify-center min-h-screen">
+      {/* Massive Horizontal Black Stripe */}
+      <div className="absolute top-[40%] -translate-y-1/2 left-0 w-full h-[18vw] bg-black z-0 pointer-events-none" />
+
       {/* Floating Image on Hover */}
       <div 
         className="pointer-events-none fixed z-50 transition-opacity duration-300 ease-out"
@@ -39,7 +42,7 @@ export default function TalentCategories() {
           transform: "translate(-50%, -50%)"
         }}
       >
-        <div className="relative w-[300px] md:w-[400px] aspect-[3/4] overflow-hidden shadow-2xl">
+        <div className="relative w-[280px] md:w-[400px] aspect-[3/4] overflow-hidden shadow-[0_40px_80px_rgba(0,0,0,0.4)]">
           {CATEGORIES.map((cat, idx) => {
             const img = PlaceHolderImages.find(p => p.id === cat.imageId);
             return (
@@ -49,7 +52,7 @@ export default function TalentCategories() {
                 alt={cat.name}
                 fill
                 className={cn(
-                  "object-cover transition-opacity duration-500 grayscale",
+                  "object-cover transition-opacity duration-500",
                   hoveredIndex === idx ? "opacity-100" : "opacity-0"
                 )}
                 data-ai-hint="editorial portrait"
@@ -71,8 +74,8 @@ export default function TalentCategories() {
             >
               <h2 
                 className={cn(
-                  "text-[10vw] md:text-[8vw] font-black font-editorial leading-[0.85] tracking-[-0.05em] transition-all duration-300 uppercase select-none",
-                  hoveredIndex === idx ? "text-white mix-blend-difference" : "text-black"
+                  "text-[12vw] md:text-[10vw] font-black font-editorial leading-[0.8] tracking-[-0.06em] transition-all duration-300 uppercase select-none text-white mix-blend-difference",
+                  hoveredIndex === idx ? "opacity-100 scale-105" : "opacity-100"
                 )}
               >
                 {cat.name}
@@ -86,10 +89,9 @@ export default function TalentCategories() {
       </div>
 
       {/* Agency Statement */}
-      <div className="mt-32 px-6 relative z-10">
-        <p className="text-[9px] md:text-[10px] font-black font-editorial tracking-tight text-center max-w-[600px] mx-auto uppercase leading-tight text-black opacity-80">
-          DULCEDO® IS A FULL-SERVICE TALENT MANAGEMENT AGENCY WITH TEAMS AND OFFICES <br className="hidden md:block" />
-          IN LOS ANGELES, NEW YORK CITY, MIAMI, TORONTO AND MONTREAL.
+      <div className="mt-40 px-6 relative z-10">
+        <p className="text-[9px] font-black font-editorial tracking-tight text-center max-w-[800px] mx-auto uppercase leading-tight text-black">
+          DULCEDO® IS A FULL-SERVICE TALENT MANAGEMENT AGENCY WITH TEAMS AND OFFICES IN LOS ANGELES, NEW YORK CITY, MIAMI, TORONTO AND MONTREAL.
         </p>
       </div>
     </section>
