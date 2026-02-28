@@ -11,27 +11,27 @@ export default function CastingSection() {
   ];
 
   return (
-    <section className="bg-white py-32 border-t border-black/5">
+    <section className="bg-white py-24 border-t border-black/5">
       <div className="container mx-auto px-6 text-center">
-        <h2 className="text-5xl md:text-8xl font-black font-editorial tracking-tighter mb-8">
-          CAST YOUR PROFILES
+        <h2 className="text-4xl md:text-6xl font-black font-editorial tracking-tighter mb-6 uppercase">
+          Cast Your Profiles
         </h2>
-        <p className="text-muted-foreground max-w-xl mx-auto mb-12 text-lg">
+        <p className="text-muted-foreground max-w-lg mx-auto mb-10 text-base leading-relaxed">
           We bridge the gap between world-class talent and premier brands, ensuring every production is elevated by the right voice.
         </p>
-        <Button className="bg-black text-white hover:bg-primary hover:text-black rounded-none px-12 h-14 font-editorial tracking-widest mb-24">
+        <Button className="bg-black text-white hover:bg-primary hover:text-black rounded-none px-10 h-12 font-editorial text-xs tracking-widest mb-20">
           EXPLORE NOW
         </Button>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {cards.map((card, i) => (
-            <div key={i} className="text-left border border-black/10 p-12 hover:border-primary transition-colors group">
-              <span className="text-xs font-editorial tracking-[0.3em] text-muted-foreground mb-4 block">0{i + 1} / OPTIONS</span>
-              <h3 className="text-3xl font-black font-editorial mb-2 leading-tight">
+            <div key={i} className="text-left border border-black/10 p-10 hover:border-primary transition-colors group">
+              <span className="text-[10px] font-editorial tracking-[0.3em] text-muted-foreground mb-4 block">0{i + 1} / OPTIONS</span>
+              <h3 className="text-2xl font-black font-editorial mb-2 leading-tight">
                 {card.title} <br /> <span className="text-primary">{card.subtitle}</span>
               </h3>
-              <div className="w-12 h-1 bg-black group-hover:w-full transition-all duration-500 my-6" />
-              <p className="text-muted-foreground leading-relaxed">
+              <div className="w-10 h-[1px] bg-black group-hover:w-full transition-all duration-500 my-5" />
+              <p className="text-sm text-muted-foreground leading-relaxed">
                 {card.description}
               </p>
             </div>
