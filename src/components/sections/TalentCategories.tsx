@@ -62,12 +62,17 @@ export default function TalentCategories() {
           </div>
         </div>
 
-        {/* Static Image Reveal - Positioned straight at the right */}
+        {/* Static Image Reveal - Positioned straight at the right, vertically aligned with hover */}
         <div 
           className={cn(
             "absolute right-0 lg:right-[5%] top-1/2 -translate-y-1/2 pointer-events-none z-20 transition-all duration-700 ease-in-out hidden xl:block",
             hoveredIndex !== null ? "opacity-100 translate-x-0" : "opacity-0 translate-x-12"
           )}
+          style={{
+            transform: hoveredIndex !== null 
+              ? `translateY(calc(-50% + ${(hoveredIndex - (CATEGORIES.length - 1) / 2) * 6}vw))` 
+              : 'translateY(-50%)'
+          }}
         >
           <div className="relative w-[280px] aspect-[3/4] overflow-hidden shadow-[0_40px_80px_rgba(0,0,0,0.4)] border-[10px] border-white bg-neutral-100">
             {CATEGORIES.map((cat, idx) => {
