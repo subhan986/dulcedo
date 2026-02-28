@@ -28,7 +28,7 @@ export default function TalentCategories() {
   }, []);
 
   return (
-    <section className="bg-white py-60 relative overflow-hidden flex flex-col items-center justify-center min-h-screen">
+    <section className="bg-white py-32 relative overflow-hidden flex flex-col items-center justify-center min-h-[80vh]">
       
       {/* Floating Image on Hover */}
       <div 
@@ -40,7 +40,7 @@ export default function TalentCategories() {
           transform: `translate(-50%, -50%) rotate(${hoveredIndex !== null ? (hoveredIndex % 2 === 0 ? 4 : -4) : 0}deg) scale(${hoveredIndex !== null ? 1 : 0.8})`
         }}
       >
-        <div className="relative w-[280px] md:w-[380px] aspect-[3/4] overflow-hidden shadow-[0_60px_100px_rgba(0,0,0,0.5)] border-[12px] border-white bg-neutral-200">
+        <div className="relative w-[220px] md:w-[320px] aspect-[3/4] overflow-hidden shadow-[0_40px_80px_rgba(0,0,0,0.4)] border-[8px] border-white bg-neutral-200">
           {CATEGORIES.map((cat, idx) => {
             const img = PlaceHolderImages.find(p => p.id === cat.imageId);
             return (
@@ -68,7 +68,7 @@ export default function TalentCategories() {
               key={cat.name}
               onMouseEnter={() => setHoveredIndex(idx)}
               onMouseLeave={() => setHoveredIndex(null)}
-              className="relative w-full group cursor-pointer py-6 md:py-8 transition-colors duration-300"
+              className="relative w-full group cursor-pointer py-4 md:py-6 transition-colors duration-300"
             >
               {/* The "Line" - Hover Background */}
               <div 
@@ -81,7 +81,7 @@ export default function TalentCategories() {
               <div className="container mx-auto px-6 flex justify-center">
                 <h2 
                   className={cn(
-                    "text-[12vw] md:text-[10vw] font-black font-editorial leading-[0.75] tracking-[-0.06em] transition-all duration-500 uppercase select-none",
+                    "text-[10vw] md:text-[8vw] font-black font-editorial leading-[0.75] tracking-[-0.06em] transition-all duration-500 uppercase select-none",
                     hoveredIndex === idx ? "text-white scale-105" : "text-black scale-100"
                   )}
                 >
@@ -97,8 +97,8 @@ export default function TalentCategories() {
       </div>
 
       {/* Agency Statement */}
-      <div className="mt-40 px-6 relative z-10">
-        <p className="text-[10px] font-black font-editorial tracking-[0.2em] text-center max-w-[900px] mx-auto uppercase leading-tight text-black/30">
+      <div className="mt-24 px-6 relative z-10">
+        <p className="text-[9px] font-black font-editorial tracking-[0.2em] text-center max-w-[800px] mx-auto uppercase leading-tight text-black/30">
           DULCEDO® IS A FULL-SERVICE TALENT MANAGEMENT AGENCY WITH TEAMS AND OFFICES IN LOS ANGELES, NEW YORK CITY, MIAMI, TORONTO AND MONTREAL.
         </p>
       </div>
