@@ -28,21 +28,19 @@ export default function TalentCategories() {
   }, []);
 
   return (
-    <section className="bg-[#f2f2f2] py-60 relative overflow-hidden flex flex-col items-center justify-center min-h-screen">
-      {/* Massive Horizontal Black Stripe */}
-      <div className="absolute top-[40%] -translate-y-1/2 left-0 w-full h-[18vw] bg-black z-0 pointer-events-none" />
-
+    <section className="bg-white py-60 relative overflow-hidden flex flex-col items-center justify-center min-h-screen">
+      
       {/* Floating Image on Hover */}
       <div 
-        className="pointer-events-none fixed z-50 transition-opacity duration-300 ease-out"
+        className="pointer-events-none fixed z-50 transition-all duration-300 ease-out"
         style={{ 
           opacity: hoveredIndex !== null ? 1 : 0,
           left: mousePos.x,
           top: mousePos.y,
-          transform: "translate(-50%, -50%)"
+          transform: `translate(-50%, -50%) rotate(${hoveredIndex !== null ? (hoveredIndex % 2 === 0 ? 4 : -4) : 0}deg) scale(${hoveredIndex !== null ? 1 : 0.8})`
         }}
       >
-        <div className="relative w-[280px] md:w-[400px] aspect-[3/4] overflow-hidden shadow-[0_40px_80px_rgba(0,0,0,0.4)]">
+        <div className="relative w-[280px] md:w-[380px] aspect-[3/4] overflow-hidden shadow-[0_60px_100px_rgba(0,0,0,0.5)] border-[12px] border-white bg-neutral-200">
           {CATEGORIES.map((cat, idx) => {
             const img = PlaceHolderImages.find(p => p.id === cat.imageId);
             return (
@@ -63,26 +61,36 @@ export default function TalentCategories() {
       </div>
 
       {/* Categories List */}
-      <div className="container mx-auto px-6 relative z-10">
-        <div className="flex flex-col items-center">
+      <div className="w-full relative z-10">
+        <div className="flex flex-col">
           {CATEGORIES.map((cat, idx) => (
             <div
               key={cat.name}
               onMouseEnter={() => setHoveredIndex(idx)}
               onMouseLeave={() => setHoveredIndex(null)}
-              className="relative group cursor-pointer"
+              className="relative w-full group cursor-pointer py-6 md:py-8 transition-colors duration-300"
             >
-              <h2 
+              {/* The "Line" - Hover Background */}
+              <div 
                 className={cn(
-                  "text-[12vw] md:text-[10vw] font-black font-editorial leading-[0.8] tracking-[-0.06em] transition-all duration-300 uppercase select-none text-white mix-blend-difference",
-                  hoveredIndex === idx ? "opacity-100 scale-105" : "opacity-100"
+                  "absolute inset-0 bg-black transition-all duration-500 ease-out -z-10 origin-center",
+                  hoveredIndex === idx ? "opacity-100 scale-y-110" : "opacity-0 scale-y-0"
                 )}
-              >
-                {cat.name}
-                {cat.hasPlus && (
-                  <span className="text-[0.4em] font-black tracking-tight align-top ml-2">(+)</span>
-                )}
-              </h2>
+              />
+              
+              <div className="container mx-auto px-6 flex justify-center">
+                <h2 
+                  className={cn(
+                    "text-[12vw] md:text-[10vw] font-black font-editorial leading-[0.75] tracking-[-0.06em] transition-all duration-500 uppercase select-none mix-blend-difference text-white",
+                    hoveredIndex === idx ? "scale-105" : "scale-100"
+                  )}
+                >
+                  {cat.name}
+                  {cat.hasPlus && (
+                    <span className="text-[0.4em] font-black tracking-tighter align-top ml-2">(+)</span>
+                  )}
+                </h2>
+              </div>
             </div>
           ))}
         </div>
@@ -90,7 +98,7 @@ export default function TalentCategories() {
 
       {/* Agency Statement */}
       <div className="mt-40 px-6 relative z-10">
-        <p className="text-[9px] font-black font-editorial tracking-tight text-center max-w-[800px] mx-auto uppercase leading-tight text-black">
+        <p className="text-[10px] font-black font-editorial tracking-[0.2em] text-center max-w-[900px] mx-auto uppercase leading-tight text-black/30">
           DULCEDO® IS A FULL-SERVICE TALENT MANAGEMENT AGENCY WITH TEAMS AND OFFICES IN LOS ANGELES, NEW YORK CITY, MIAMI, TORONTO AND MONTREAL.
         </p>
       </div>
