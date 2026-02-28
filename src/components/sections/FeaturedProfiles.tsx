@@ -17,39 +17,39 @@ export default function FeaturedProfiles() {
   return (
     <section className="bg-white py-32 overflow-hidden">
       <div className="container mx-auto px-6">
-        {/* Editorial Heading Structure */}
-        <div className="relative w-full flex flex-col items-center justify-center mb-40">
-          {/* Thin background line */}
-          <div className="absolute top-[65%] left-[-10vw] right-[-10vw] h-[1px] bg-black/10 z-0" />
+        {/* Editorial Heading Structure - Exact Match to Reference */}
+        <div className="relative w-full flex flex-col items-center justify-center mb-48">
+          {/* Horizontal line centered vertically */}
+          <div className="absolute top-[55%] left-[-10vw] right-[-10vw] h-[1px] bg-black/10 z-0" />
           
           <div className="relative z-10 flex flex-col items-center">
-            <span className="font-script text-[10vw] md:text-[8vw] lg:text-[6vw] text-black italic -mb-[0.45em] z-20 ml-[-12%] leading-none">
+            <span className="font-serif italic text-[12vw] md:text-[10vw] lg:text-[8vw] text-black leading-none -mb-[0.25em]">
               Featured
             </span>
-            <h2 className="font-editorial font-black text-[15vw] md:text-[12vw] lg:text-[10vw] leading-none tracking-tighter uppercase text-black z-10">
+            <h2 className="font-editorial font-black text-[14vw] md:text-[12vw] lg:text-[10vw] leading-none tracking-tighter uppercase text-black">
               PROFILES
             </h2>
           </div>
         </div>
 
         {/* Profiles Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-20">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-24">
           {PROFILES.map((profile, i) => {
             const img = PlaceHolderImages.find((p) => p.id === profile.id);
             return (
               <div key={i} className="flex flex-col group cursor-pointer">
-                {/* Profile Header: Info above image */}
-                <div className="flex justify-between items-end mb-4 border-b border-black/5 pb-3">
+                {/* Profile Header: Info above image - Precise Editorial Weights */}
+                <div className="flex justify-between items-end mb-4 border-b border-black/10 pb-4">
                   <div className="flex flex-col">
-                    <h3 className="font-editorial font-black text-[14px] md:text-[16px] tracking-tight uppercase">
+                    <h3 className="font-editorial font-black text-[13px] tracking-tight uppercase">
                       {profile.name}
                     </h3>
                   </div>
                   <div className="flex flex-col items-end">
-                    <span className="font-editorial font-bold text-[8px] tracking-tighter text-black/40 uppercase leading-none mb-1">
+                    <span className="font-editorial font-black text-[8px] tracking-tighter text-black uppercase leading-none mb-1">
                       SOCIAL REACH
                     </span>
-                    <span className="font-editorial font-black text-[12px] tracking-tighter text-black uppercase leading-none">
+                    <span className="font-editorial font-black text-[13px] tracking-tighter text-black uppercase leading-none">
                       {profile.reach}
                     </span>
                   </div>
@@ -66,7 +66,7 @@ export default function FeaturedProfiles() {
                   />
                   
                   {/* Subtle overlay on hover */}
-                  <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                  <div className="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 </div>
               </div>
             );

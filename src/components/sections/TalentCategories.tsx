@@ -29,7 +29,7 @@ export default function TalentCategories() {
                 key={cat.name}
                 onMouseEnter={() => setHoveredIndex(idx)}
                 onMouseLeave={() => setHoveredIndex(null)}
-                className="relative w-full group cursor-pointer py-2 md:py-3 flex justify-center"
+                className="relative w-full group cursor-pointer py-4 flex justify-center"
               >
                 {/* Full-width Inversion Background */}
                 <div 
@@ -41,7 +41,7 @@ export default function TalentCategories() {
                 
                 <h2 
                   className={cn(
-                    "text-[7vw] md:text-[5.5vw] font-bold font-editorial leading-[0.8] tracking-[-0.08em] transition-all duration-500 uppercase select-none text-center mix-blend-difference",
+                    "text-[8vw] md:text-[6.5vw] font-bold font-editorial leading-[0.8] tracking-[-0.08em] transition-all duration-500 uppercase select-none text-center mix-blend-difference",
                     hoveredIndex === idx ? "text-white" : "text-black"
                   )}
                 >
@@ -51,7 +51,7 @@ export default function TalentCategories() {
                   )}
                 </h2>
 
-                {/* Individual Editorial Portrait - Anchored to row vertical center */}
+                {/* Individual Editorial Portrait - Anchored to specific row */}
                 <div 
                   className={cn(
                     "absolute right-[-15%] top-1/2 -translate-y-1/2 pointer-events-none z-20 transition-all duration-500 ease-out hidden xl:block",
@@ -77,10 +77,11 @@ export default function TalentCategories() {
             ))}
           </div>
 
-          {/* Minimal Agency Statement */}
+          {/* Minimal Agency Statement - Updated to exact reference text */}
           <div className="mt-24 px-6 text-center max-w-[800px]">
-            <p className="text-[11px] font-bold font-editorial tracking-[0.4em] uppercase leading-relaxed text-black/20">
-              DULCEDO® IS A FULL-SERVICE TALENT MANAGEMENT AGENCY OPERATING GLOBALLY FROM NEW YORK, LOS ANGELES, AND MONTREAL.
+            <p className="text-[10px] md:text-[11px] font-black font-editorial tracking-[0.2em] uppercase leading-tight text-black">
+              DULCEDO® IS A FULL-SERVICE TALENT MANAGEMENT AGENCY WITH TEAMS AND OFFICES<br className="hidden md:block" />
+              IN LOS ANGELES, NEW YORK CITY, MIAMI, TORONTO AND MONTREAL.
             </p>
           </div>
         </div>
