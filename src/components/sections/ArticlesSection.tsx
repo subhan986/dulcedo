@@ -41,7 +41,7 @@ export default function ArticlesSection() {
           <div className="absolute w-full h-[1.5px] bg-black/20 top-1/2 -translate-y-1/2 z-0" />
           
           <div className="relative z-10 flex flex-col items-center justify-center">
-            <span className="font-script text-[8vw] md:text-[6.5vw] text-black italic leading-none -mb-[0.4em] z-20 select-none">
+            <span className="font-script text-[8vw] md:text-[6.5vw] text-black italic leading-none -mb-[0.1em] z-20 select-none">
               Latest
             </span>
             <h2 className="font-editorial font-bold text-[8vw] md:text-[6.5vw] leading-[0.8] tracking-tighter uppercase text-black select-none">
