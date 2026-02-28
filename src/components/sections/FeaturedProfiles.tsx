@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -27,7 +28,7 @@ export default function FeaturedProfiles() {
             <span className="font-script text-[8vw] md:text-[6.5vw] text-black italic leading-none -mb-[0.4em] z-20 select-none">
               Featured
             </span>
-            <h2 className="font-editorial font-black text-[8vw] md:text-[6.5vw] leading-[0.8] tracking-tighter uppercase text-black select-none">
+            <h2 className="font-editorial font-bold text-[8vw] md:text-[6.5vw] leading-[0.8] tracking-tighter uppercase text-black select-none">
               PROFILES
             </h2>
           </div>
