@@ -3,71 +3,89 @@
 
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Button } from "@/components/ui/button";
+
+const ARTICLES = [
+  { 
+    id: "article-1", 
+    title: "DULCEDO x Milano Cortina 2026 Winter Olympics Recap", 
+    categories: ["ANNOUNCEMENTS & MILESTONES", "ATHLETES", "PRESS, MEDIA & AWARDS", "TALENT SPOTLIGHTS", "CAMPAIGNS & PARTNERSHIPS"] 
+  },
+  { 
+    id: "article-2", 
+    title: "THE FUTURE OF DIGITAL INFLUENCE IN FASHION", 
+    categories: ["INSIGHTS", "MODELS", "TRENDS"] 
+  },
+  { 
+    id: "article-3", 
+    title: "CREATIVE DIRECTION: THE NEW ERA OF BRANDING", 
+    categories: ["AGENCY", "CREATIVE", "NEWSROOM"] 
+  },
+];
 
 export default function ArticlesSection() {
-  const articles = [
-    { id: "article-1", title: "LULULEMON PARTNERS WITH DULCEDO TALENT", date: "JANUARY 24, 2024", type: "COLLABORATION" },
-    { id: "article-2", title: "THE FUTURE OF DIGITAL INFLUENCE", date: "FEBRUARY 12, 2024", type: "INSIGHTS" },
-    { id: "article-3", title: "ATHLETES SHAPING MODERN CULTURE", date: "MARCH 05, 2024", type: "TRENDS" },
-  ];
-
   return (
-    <section className="bg-muted/30 py-24">
-      <div className="container mx-auto px-6">
-        <div className="flex items-center justify-center mb-16 gap-4">
-          <div className="h-[1px] bg-black/10 flex-grow" />
-          <h2 className="text-4xl md:text-6xl text-center whitespace-nowrap">
-            <span className="font-script lowercase">Latest</span> <span className="font-editorial font-black">ARTICLES</span>
-          </h2>
-          <div className="h-[1px] bg-black/10 flex-grow" />
+    <section className="bg-background py-32 px-6">
+      <div className="container mx-auto max-w-[1600px]">
+        {/* Editorial Heading - Exact Match to Reference */}
+        <div className="relative w-full flex flex-col items-center justify-center mb-32 min-h-[15vw]">
+          {/* Horizontal Strike-through line */}
+          <div className="absolute w-full h-[1px] bg-black/20 top-1/2 -translate-y-1/2 z-0" />
+          
+          <div className="relative z-10 flex flex-col items-center justify-center">
+            <span className="font-script text-[8vw] md:text-[6.5vw] text-black italic leading-none -mb-[0.1em] z-20 select-none">
+              Latest
+            </span>
+            <h2 className="font-editorial font-bold text-[8vw] md:text-[6.5vw] leading-[0.8] tracking-tighter uppercase text-black select-none">
+              ARTICLES
+            </h2>
+          </div>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
-          <div className="space-y-12">
-            {articles.map((article, i) => {
-              const img = PlaceHolderImages.find(p => p.id === article.id);
-              return (
-                <div key={i} className="flex gap-8 group cursor-pointer">
-                  <div className="w-48 h-48 relative shrink-0 overflow-hidden">
-                    <Image
-                      src={img?.imageUrl || ""}
-                      alt={article.title}
-                      fill
-                      className="object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
-                    />
-                  </div>
-                  <div className="flex flex-col justify-center">
-                    <span className="text-xs font-editorial tracking-widest text-primary mb-2">{article.type}</span>
-                    <h3 className="text-xl font-black font-editorial leading-tight mb-4 group-hover:text-primary transition-colors">
-                      {article.title}
-                    </h3>
-                    <span className="text-xs font-editorial text-muted-foreground">{article.date}</span>
-                    <Button variant="link" className="p-0 h-auto text-black font-editorial text-xs tracking-widest mt-4 w-fit hover:text-primary">
-                      READ MORE →
-                    </Button>
+        {/* Article Feed */}
+        <div className="flex flex-col space-y-20 max-w-[1200px] mx-auto">
+          {ARTICLES.map((article) => {
+            const img = PlaceHolderImages.find(p => p.id === article.id);
+            return (
+              <div key={article.id} className="flex flex-col md:flex-row gap-8 md:gap-16 group cursor-pointer border-t border-black/5 pt-12 first:border-t-0 first:pt-0">
+                {/* Article Image - 16:9 Aspect Ratio */}
+                <div className="w-full md:w-1/3 aspect-video relative overflow-hidden bg-neutral-200 border border-black/5">
+                  <Image
+                    src={img?.imageUrl || ""}
+                    alt={article.title}
+                    fill
+                    className="object-cover grayscale group-hover:grayscale-0 transition-all duration-1000"
+                    data-ai-hint={img?.imageHint}
+                  />
+                </div>
+
+                {/* Article Content */}
+                <div className="w-full md:w-2/3 flex flex-col justify-start pt-2">
+                  <h3 className="text-xl md:text-2xl font-black font-editorial leading-[1.1] mb-6 uppercase tracking-tight group-hover:text-primary transition-colors duration-300">
+                    {article.title}
+                  </h3>
+                  
+                  {/* Category Labels - Clinical Editorial Style */}
+                  <div className="flex flex-wrap gap-x-6 gap-y-2">
+                    {article.categories.map((cat, idx) => (
+                      <span 
+                        key={idx} 
+                        className="text-[9px] md:text-[10px] font-editorial font-black tracking-[0.15em] text-black uppercase opacity-60 group-hover:opacity-100 transition-opacity"
+                      >
+                        {cat}
+                      </span>
+                    ))}
                   </div>
                 </div>
-              );
-            })}
-          </div>
-
-          <div className="relative h-[600px] group overflow-hidden border border-black/10">
-             <Image
-                src={PlaceHolderImages.find(p => p.id === "article-1")?.imageUrl || ""}
-                alt="Main Feature"
-                fill
-                className="object-cover grayscale group-hover:grayscale-0 transition-all duration-1000"
-              />
-              <div className="absolute inset-0 bg-black/40 p-12 flex flex-col justify-end">
-                <h2 className="text-white text-4xl md:text-6xl font-black font-editorial leading-none mb-6">
-                  NEW YORK FASHION WEEK: <br /> <span className="gold-gradient">THE TAKEOVER</span>
-                </h2>
-                <Button className="bg-white text-black rounded-none px-8 font-editorial tracking-widest w-fit hover:bg-primary transition-colors">
-                  VIEW STORY
-                </Button>
               </div>
-          </div>
+            );
+          })}
+        </div>
+
+        {/* Bottom CTA */}
+        <div className="flex justify-center mt-32">
+          <button className="font-editorial font-black text-[12px] tracking-[0.3em] uppercase border-b border-black pb-1 hover:text-primary hover:border-primary transition-all">
+            VIEW ALL ARTICLES
+          </button>
         </div>
       </div>
     </section>
