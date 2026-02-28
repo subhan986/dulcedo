@@ -10,8 +10,8 @@ const CATEGORIES = [
   { name: "MODELS", hasPlus: true, imageId: "talent-1" },
   { name: "INFLUENCERS", hasPlus: false, imageId: "talent-2" },
   { name: "ATHLETES", hasPlus: false, imageId: "talent-3" },
-  { name: "ENTERTAINERS", hasPlus: false, imageId: "talent-5" },
-  { name: "GAMERS", hasPlus: false, imageId: "talent-4" },
+  { name: "ENTERTAINERS", hasPlus: false, imageId: "talent-4" },
+  { name: "GAMERS", hasPlus: false, imageId: "talent-5" },
 ];
 
 export default function TalentCategories() {
@@ -41,8 +41,8 @@ export default function TalentCategories() {
                 
                 <h2 
                   className={cn(
-                    "text-[7.5vw] md:text-[6vw] font-bold font-editorial leading-[0.8] tracking-[-0.08em] transition-all duration-500 uppercase select-none text-center",
-                    hoveredIndex === idx ? "text-white scale-105" : "text-black scale-100"
+                    "text-[7.5vw] md:text-[6vw] font-bold font-editorial leading-[0.8] tracking-[-0.08em] transition-all duration-500 uppercase select-none text-center mix-blend-difference",
+                    hoveredIndex === idx ? "text-white" : "text-black"
                   )}
                 >
                   {cat.name}
@@ -65,7 +65,7 @@ export default function TalentCategories() {
         {/* Static Image Reveal - Positioned straight at the right, vertically aligned with hover */}
         <div 
           className={cn(
-            "absolute right-0 lg:right-[5%] top-1/2 -translate-y-1/2 pointer-events-none z-20 transition-all duration-700 ease-in-out hidden xl:block",
+            "absolute right-0 lg:right-[10%] top-1/2 -translate-y-1/2 pointer-events-none z-20 transition-all duration-700 ease-in-out hidden xl:block",
             hoveredIndex !== null ? "opacity-100 translate-x-0" : "opacity-0 translate-x-12"
           )}
           style={{
@@ -74,7 +74,7 @@ export default function TalentCategories() {
               : 'translateY(-50%)'
           }}
         >
-          <div className="relative w-[280px] aspect-[3/4] overflow-hidden shadow-[0_40px_80px_rgba(0,0,0,0.4)] border-[10px] border-white bg-neutral-100">
+          <div className="relative w-[180px] aspect-[3/4] overflow-hidden shadow-[0_40px_80px_rgba(0,0,0,0.4)] border-[8px] border-white bg-neutral-100">
             {CATEGORIES.map((cat, idx) => {
               const img = PlaceHolderImages.find(p => p.id === cat.imageId);
               return (
@@ -84,7 +84,7 @@ export default function TalentCategories() {
                   alt={cat.name}
                   fill
                   className={cn(
-                    "object-cover transition-opacity duration-500",
+                    "object-cover transition-opacity duration-500 grayscale",
                     hoveredIndex === idx ? "opacity-100" : "opacity-0"
                   )}
                   data-ai-hint="editorial portrait"
