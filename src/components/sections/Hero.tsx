@@ -7,7 +7,6 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { cn } from "@/lib/utils";
 
 export default function Hero() {
-  // Use a selection of high-quality editorial images for the slideshow
   const heroImageIds = ["hero-logo", "talent-1", "talent-5", "article-1"];
   const heroImages = heroImageIds.map(id => PlaceHolderImages.find(img => img.id === id)).filter(Boolean);
 
@@ -23,23 +22,22 @@ export default function Hero() {
 
   return (
     <section className="relative min-h-[80vh] md:min-h-screen bg-[#050505] flex flex-col items-center justify-center px-6 overflow-hidden">
-      {/* Elegant Curved Background Lines - Subtle Depth */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-20">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[160vw] h-[160vw] border-[0.5px] border-primary/20 rounded-full" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-[45%] -translate-y-[55%] w-[130vw] h-[130vw] border-[0.5px] border-primary/10 rounded-full rotate-45" />
+      {/* Editorial Background Geometry */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-10">
+        <div className="absolute top-0 left-0 w-full h-full border-t border-l border-primary/20 rotate-12 -translate-y-1/2 -translate-x-1/2 scale-150" />
+        <div className="absolute bottom-0 right-0 w-full h-full border-b border-r border-primary/20 -rotate-12 translate-y-1/2 translate-x-1/2 scale-150" />
       </div>
 
-      <div className="relative z-10 w-full max-w-[1400px] mx-auto flex items-center justify-center gap-8 md:gap-16 lg:gap-24 translate-y-12">
+      <div className="relative z-10 w-full max-w-[1400px] mx-auto flex items-center justify-center gap-8 md:gap-24 lg:gap-32 translate-y-8 md:translate-y-12">
         {/* Left Branding Text */}
         <div className="hidden lg:block shrink-0">
           <div className="flex flex-col items-start gap-1">
-            <span className="font-editorial text-[9px] tracking-[0.5em] text-primary/60 font-bold uppercase">Heritage</span>
-            <span className="font-editorial text-[11px] tracking-[0.6em] text-primary font-bold">EST. 2008</span>
+            <span className="font-editorial text-[10px] tracking-[0.4em] text-primary font-bold uppercase">We Are</span>
           </div>
         </div>
 
-        {/* Central Image Container with Crossfade - Adjusted to 9:16 and smaller width */}
-        <div className="relative w-[50vw] md:w-[20vw] lg:w-[15vw] aspect-[9/16] overflow-hidden shadow-[0_0_100px_rgba(0,0,0,1)] border border-white/5 bg-neutral-900 group">
+        {/* Central Image Container */}
+        <div className="relative w-[60vw] md:w-[25vw] lg:w-[18vw] aspect-[9/16] overflow-hidden shadow-[0_0_80px_rgba(0,0,0,0.8)] border border-white/5 bg-neutral-900 group">
           {heroImages.map((img, index) => (
             <div
               key={img?.id}
@@ -58,34 +56,31 @@ export default function Hero() {
               />
             </div>
           ))}
-          
-          {/* Overlay gradient for depth */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent z-20 pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent z-20 pointer-events-none" />
         </div>
 
         {/* Right Branding Text */}
         <div className="hidden lg:block shrink-0">
           <div className="flex flex-col items-end gap-1">
-            <span className="font-editorial text-[9px] tracking-[0.5em] text-primary/60 font-bold uppercase">Agency</span>
-            <span className="font-editorial text-[11px] tracking-[0.6em] text-primary font-bold uppercase">Dulcedo®</span>
+            <span className="font-editorial text-[10px] tracking-[0.4em] text-primary font-bold uppercase">Dulcedo®</span>
           </div>
         </div>
       </div>
       
       {/* Mobile Branding Support */}
-      <div className="lg:hidden mt-20 flex items-center justify-between w-full max-w-[50vw]">
-        <span className="font-editorial text-[9px] tracking-[0.4em] text-primary font-bold">EST. 2008</span>
+      <div className="lg:hidden mt-12 flex items-center justify-between w-full max-w-[60vw]">
+        <span className="font-editorial text-[9px] tracking-[0.4em] text-primary font-bold">WE ARE</span>
         <span className="font-editorial text-[9px] tracking-[0.4em] text-primary font-bold uppercase">Dulcedo®</span>
       </div>
 
       {/* Slide Indicator */}
-      <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex gap-3 z-30">
+      <div className="absolute bottom-12 left-1/2 -translate-x-1/2 flex gap-3 z-30">
         {heroImages.map((_, i) => (
           <div 
             key={i} 
             className={cn(
               "h-[1.5px] transition-all duration-500",
-              i === currentIndex ? "w-8 bg-primary" : "w-4 bg-white/20"
+              i === currentIndex ? "w-8 bg-primary" : "w-4 bg-white/10"
             )} 
           />
         ))}

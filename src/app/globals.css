@@ -11,19 +11,19 @@
     --card-foreground: 0 0% 0%;
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 0%;
-    --primary: 43 100% 50%; /* Gold */
+    --primary: 40 50% 56%; /* Muted Gold #C5A059 */
     --primary-foreground: 0 0% 100%;
     --secondary: 0 0% 0%; /* Black */
-    --secondary-foreground: 43 100% 50%;
+    --secondary-foreground: 40 50% 56%;
     --muted: 0 0% 96%;
     --muted-foreground: 0 0% 45%;
-    --accent: 43 100% 50%;
+    --accent: 40 50% 56%;
     --accent-foreground: 0 0% 0%;
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 98%;
     --border: 0 0% 90%;
     --input: 0 0% 90%;
-    --ring: 43 100% 50%;
+    --ring: 40 50% 56%;
     --radius: 0rem;
   }
   .dark {
@@ -33,19 +33,19 @@
     --card-foreground: 0 0% 100%;
     --popover: 0 0% 3%;
     --popover-foreground: 0 0% 100%;
-    --primary: 43 100% 50%;
+    --primary: 40 50% 56%;
     --primary-foreground: 0 0% 0%;
-    --secondary: 43 100% 50%;
+    --secondary: 40 50% 56%;
     --secondary-foreground: 0 0% 0%;
     --muted: 0 0% 15%;
     --muted-foreground: 0 0% 70%;
-    --accent: 43 100% 50%;
+    --accent: 40 50% 56%;
     --accent-foreground: 0 0% 0%;
     --destructive: 0 62% 30%;
     --destructive-foreground: 0 0% 98%;
     --border: 0 0% 15%;
     --input: 0 0% 15%;
-    --ring: 43 100% 50%;
+    --ring: 40 50% 56%;
   }
 }
 
@@ -65,13 +65,17 @@
   text-transform: uppercase;
 }
 
+.font-serif {
+  font-family: 'Times New Roman', serif;
+}
+
 .font-script {
   font-family: 'Times New Roman', serif;
   font-style: italic;
 }
 
 .gold-gradient {
-  background: linear-gradient(to right, #D4AF37, #F9E29C, #D4AF37);
+  background: linear-gradient(to right, #C5A059, #F9E29C, #C5A059);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
