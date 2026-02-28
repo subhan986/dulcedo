@@ -2,72 +2,31 @@
 "use client";
 
 import Link from "next/link";
-import { Rocket, Menu } from "lucide-react";
+import { Menu, Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import {
-  Sheet,
-  SheetContent,
-  SheetTrigger,
-} from "@/components/ui/sheet";
-import { useState } from "react";
-
-const NAV_LINKS = [
-  { name: "Features", href: "#features" },
-  { name: "Testimonials", href: "#testimonials" },
-  { name: "AI Tool", href: "#ai-tool" },
-];
 
 export default function Navbar() {
-  const [isOpen, setIsOpen] = useState(false);
-
   return (
-    <nav className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur-md">
-      <div className="container mx-auto flex h-16 items-center justify-between px-4 sm:px-6">
-        <Link href="/" className="flex items-center space-x-2">
-          <Rocket className="h-6 w-6 text-primary" />
-          <span className="text-xl font-bold tracking-tight text-primary font-headline">LaunchPad Lite</span>
-        </Link>
-
-        {/* Desktop Nav */}
-        <div className="hidden md:flex md:items-center md:space-x-8">
-          {NAV_LINKS.map((link) => (
-            <Link
-              key={link.name}
-              href={link.href}
-              className="text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
-            >
-              {link.name}
-            </Link>
-          ))}
-          <Button className="bg-secondary hover:bg-secondary/90 text-white shadow-lg transition-all hover:scale-105">
-            Get Started
+    <nav className="absolute top-0 z-50 w-full bg-transparent">
+      <div className="container mx-auto flex h-24 items-center justify-between px-6">
+        <div className="flex items-center space-x-6">
+          <Button variant="ghost" size="icon" className="text-white hover:bg-white/10">
+            <Menu className="h-6 w-6" />
           </Button>
         </div>
 
-        {/* Mobile Nav */}
-        <div className="md:hidden">
-          <Sheet open={isOpen} onOpenChange={setIsOpen}>
-            <SheetTrigger asChild>
-              <Button variant="ghost" size="icon">
-                <Menu className="h-6 w-6" />
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="right">
-              <div className="flex flex-col space-y-4 pt-10">
-                {NAV_LINKS.map((link) => (
-                  <Link
-                    key={link.name}
-                    href={link.href}
-                    onClick={() => setIsOpen(false)}
-                    className="text-lg font-medium text-muted-foreground hover:text-primary"
-                  >
-                    {link.name}
-                  </Link>
-                ))}
-                <Button className="bg-secondary text-white w-full">Get Started</Button>
-              </div>
-            </SheetContent>
-          </Sheet>
+        <Link href="/" className="flex flex-col items-center">
+          <span className="text-3xl font-bold tracking-[0.3em] text-white font-editorial">DULCEDO</span>
+          <span className="text-[10px] tracking-[0.5em] text-white/60 font-editorial">MANAGEMENT</span>
+        </Link>
+
+        <div className="flex items-center space-x-4">
+          <Button variant="ghost" size="icon" className="text-white hover:bg-white/10">
+            <Search className="h-5 w-5" />
+          </Button>
+          <Button variant="outline" className="border-white text-white hover:bg-white hover:text-black hidden md:flex font-editorial text-xs tracking-widest px-8">
+            CONTACT
+          </Button>
         </div>
       </div>
     </nav>
