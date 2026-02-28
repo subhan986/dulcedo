@@ -5,34 +5,34 @@ import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function TalentCategories() {
-  const categories = ["MODELS (+)", "INFLUENCERS", "ATHLETES", "ENTERTAINERS", "GAMERS"];
-  const img = PlaceHolderImages.find(p => p.id === "talent-5"); // Using an editorial portrait
+  const categories = ["INFLUENCERS", "ATHLETES", "ENTERTAINERS", "GAMERS"];
+  const img = PlaceHolderImages.find(p => p.id === "talent-5");
 
   return (
-    <section className="bg-white pt-96 pb-24 relative overflow-hidden">
-      {/* Horizontal Black Bar - Positioned behind the first category */}
-      <div className="absolute top-[420px] left-0 w-full h-[12vw] md:h-[8vw] lg:h-[7vw] bg-black z-0" />
-
+    <section className="bg-white pt-[380px] pb-24 relative overflow-hidden">
       <div className="container mx-auto px-6 relative">
-        <div className="relative z-10 flex flex-col items-center">
-          {categories.map((cat, i) => (
-            <div key={cat} className="relative group flex items-center justify-center">
-              <h2 className={`text-[15vw] md:text-[11vw] lg:text-[10vw] font-black font-editorial leading-[0.8] tracking-[-0.06em] text-center select-none ${i === 0 ? 'text-white' : 'text-black'}`}>
-                {cat === "MODELS (+)" ? (
-                  <span className="flex items-start">
-                    MODELS 
-                    <span className="text-[0.4em] font-black ml-1 mt-[0.1em] tracking-tight">(+)</span>
-                  </span>
-                ) : (
-                  cat
-                )}
+        <div className="flex flex-col items-center">
+          {/* First row with black bar background */}
+          <div className="relative w-full flex items-center justify-center mb-[-1.5vw]">
+             {/* The Black Bar spanning full viewport width */}
+            <div className="absolute inset-y-0 -left-[100vw] -right-[100vw] bg-black z-0" />
+            <h2 className="relative z-10 text-[14vw] md:text-[11vw] lg:text-[10vw] font-black font-editorial leading-[0.8] tracking-[-0.06em] text-white select-none py-6 uppercase">
+              MODELS <span className="text-[0.4em] font-black tracking-tight align-top">(+)</span>
+            </h2>
+          </div>
+
+          {/* Other rows */}
+          <div className="flex flex-col items-center">
+            {categories.map((cat) => (
+              <h2 key={cat} className="text-[14vw] md:text-[11vw] lg:text-[10vw] font-black font-editorial leading-[0.8] tracking-[-0.06em] text-black select-none uppercase">
+                {cat}
               </h2>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
 
         {/* Overlapping Image - Right side */}
-        <div className="absolute right-[2%] md:right-[5%] lg:right-[10%] top-[30px] w-[35vw] md:w-[25vw] lg:w-[18vw] aspect-[3/4] z-20 shadow-[30px_30px_60px_-15px_rgba(0,0,0,0.3)] border border-white/10">
+        <div className="absolute right-[2%] md:right-[5%] lg:right-[10%] top-[-100px] w-[35vw] md:w-[25vw] lg:w-[18vw] aspect-[3/4] z-20 shadow-[30px_30px_60px_-15px_rgba(0,0,0,0.3)] border border-white/10 hidden md:block">
            <Image
               src={img?.imageUrl || "https://picsum.photos/seed/talent/600/800"}
               alt="Editorial Portrait"
