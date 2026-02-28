@@ -18,15 +18,15 @@ export default function FeaturedProfiles() {
     <section className="bg-white py-32 overflow-hidden">
       <div className="container mx-auto px-6">
         {/* Editorial Heading Structure - Exact Match to Reference */}
-        <div className="relative w-full flex flex-col items-center justify-center mb-48">
+        <div className="relative w-full flex flex-col items-center justify-center mb-32">
           {/* Horizontal line centered vertically */}
           <div className="absolute top-[55%] left-[-10vw] right-[-10vw] h-[1px] bg-black/10 z-0" />
           
           <div className="relative z-10 flex flex-col items-center">
-            <span className="font-serif italic text-[12vw] md:text-[10vw] lg:text-[8vw] text-black leading-none -mb-[0.25em]">
+            <span className="font-serif italic text-[10vw] md:text-[8vw] lg:text-[6vw] text-black leading-none -mb-[0.15em] z-20">
               Featured
             </span>
-            <h2 className="font-editorial font-black text-[14vw] md:text-[12vw] lg:text-[10vw] leading-none tracking-tighter uppercase text-black">
+            <h2 className="font-editorial font-bold text-[10vw] md:text-[8vw] lg:text-[6vw] leading-none tracking-tight uppercase text-black">
               PROFILES
             </h2>
           </div>
