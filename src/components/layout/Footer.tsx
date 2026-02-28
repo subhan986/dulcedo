@@ -66,7 +66,7 @@ export default function Footer() {
       <div className="container mx-auto max-w-[1600px]">
         {/* Large Branded Header */}
         <div className="mb-20 text-center">
-          <h2 className="text-[18vw] font-black font-editorial leading-none tracking-tighter text-primary opacity-90 select-none">
+          <h2 className="text-[18vw] font-black font-editorial leading-none tracking-tighter text-primary select-none uppercase">
             DULCEDO
           </h2>
         </div>
@@ -94,12 +94,30 @@ export default function Footer() {
           ))}
         </div>
 
-        {/* Central Logo Symbol */}
+        {/* Central Logo Symbol with Animation */}
         <div className="flex justify-center mb-40">
           <div className="relative w-40 h-40 md:w-56 md:h-56 flex items-center justify-center">
              <svg viewBox="0 0 100 100" className="w-full h-full text-primary/60">
-              <ellipse cx="50" cy="50" rx="22" ry="38" fill="none" stroke="currentColor" strokeWidth="0.8" transform="rotate(15 50 50)" />
-              <ellipse cx="50" cy="50" rx="22" ry="38" fill="none" stroke="currentColor" strokeWidth="0.8" transform="rotate(-15 50 50)" />
+              <ellipse 
+                cx="50" 
+                cy="50" 
+                rx="22" 
+                ry="38" 
+                fill="none" 
+                stroke="currentColor" 
+                strokeWidth="0.8" 
+                className="animate-slow-spin"
+              />
+              <ellipse 
+                cx="50" 
+                cy="50" 
+                rx="22" 
+                ry="38" 
+                fill="none" 
+                stroke="currentColor" 
+                strokeWidth="0.8" 
+                className="animate-slow-spin-reverse"
+              />
             </svg>
           </div>
         </div>
