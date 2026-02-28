@@ -5,46 +5,68 @@ import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const PROFILES = [
-  { id: "talent-1", name: "ALEXA BLISS", role: "MODEL", size: "col-span-1 row-span-1" },
-  { id: "talent-2", name: "MARCUS KANE", role: "INFLUENCER", size: "col-span-1 row-span-2" },
-  { id: "talent-3", name: "ELENA ROSSI", role: "ATHLETE", size: "col-span-1 row-span-1" },
-  { id: "talent-4", name: "JORDAN SMITH", role: "GAMER", size: "col-span-1 row-span-1" },
-  { id: "talent-5", name: "SOPHIE CHEN", role: "ENTERTAINER", size: "col-span-1 row-span-2" },
-  { id: "talent-6", name: "LUCAS MÜLLER", role: "MODEL", size: "col-span-1 row-span-1" },
+  { id: "talent-1", name: "ALEXA BLISS", reach: "1.2M", role: "MODEL" },
+  { id: "talent-2", name: "MARCUS KANE", reach: "850K", role: "INFLUENCER" },
+  { id: "talent-3", name: "ELENA ROSSI", reach: "2.4M", role: "ATHLETE" },
+  { id: "talent-4", name: "JORDAN SMITH", reach: "4.1M", role: "GAMER" },
+  { id: "talent-5", name: "SOPHIE CHEN", reach: "1.8M", role: "ENTERTAINER" },
+  { id: "talent-6", name: "LUCAS MÜLLER", reach: "620K", role: "MODEL" },
 ];
 
 export default function FeaturedProfiles() {
   return (
-    <section className="bg-white py-24">
+    <section className="bg-white py-32 overflow-hidden">
       <div className="container mx-auto px-6">
-        <div className="flex items-center justify-center mb-16 gap-4">
-          <div className="h-[1px] bg-black/10 flex-grow" />
-          <h2 className="text-4xl md:text-6xl text-center whitespace-nowrap">
-            <span className="font-script lowercase">Featured</span> <span className="font-editorial font-black">PROFILES</span>
-          </h2>
-          <div className="h-[1px] bg-black/10 flex-grow" />
+        {/* Editorial Heading Structure */}
+        <div className="relative w-full flex flex-col items-center justify-center mb-32">
+          {/* Thin background line */}
+          <div className="absolute top-[45%] left-[-10vw] right-[-10vw] h-[1px] bg-black/10 z-0" />
+          
+          <div className="relative z-10 flex flex-col items-center">
+            <span className="font-script text-[12vw] md:text-[9vw] lg:text-[7.5vw] leading-[0.3] text-black italic -mb-[0.1em] tracking-tight">
+              Featured
+            </span>
+            <h2 className="font-editorial font-black text-[10vw] md:text-[8vw] lg:text-[6.5vw] leading-none tracking-tighter uppercase text-black">
+              PROFILES
+            </h2>
+          </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 auto-rows-[300px] md:auto-rows-[400px]">
+        {/* Profiles Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-20">
           {PROFILES.map((profile, i) => {
             const img = PlaceHolderImages.find((p) => p.id === profile.id);
             return (
-              <div key={i} className={`${profile.size} relative group overflow-hidden bg-muted`}>
-                <Image
-                  src={img?.imageUrl || "https://picsum.photos/seed/talent/600/800"}
-                  alt={profile.name}
-                  fill
-                  className="object-cover transition-transform duration-700 group-hover:scale-105"
-                  data-ai-hint={img?.imageHint}
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 p-8 flex flex-col justify-end">
-                  <span className="text-primary font-editorial text-xs tracking-widest mb-1">{profile.role}</span>
-                  <h3 className="text-white font-editorial text-2xl font-black">{profile.name}</h3>
-                </div>
-                <div className="absolute top-6 right-6 opacity-0 group-hover:opacity-100 transition-opacity">
-                  <div className="w-8 h-8 rounded-full border border-white/50 flex items-center justify-center">
-                    <div className="w-1 h-1 bg-white rounded-full" />
+              <div key={i} className="flex flex-col group cursor-pointer">
+                {/* Profile Header: Info above image */}
+                <div className="flex justify-between items-end mb-4 border-b border-black/5 pb-3">
+                  <div className="flex flex-col">
+                    <h3 className="font-editorial font-black text-[14px] md:text-[16px] tracking-tight uppercase">
+                      {profile.name}
+                    </h3>
                   </div>
+                  <div className="flex flex-col items-end">
+                    <span className="font-editorial font-bold text-[8px] tracking-tighter text-black/40 uppercase leading-none mb-1">
+                      SOCIAL REACH
+                    </span>
+                    <span className="font-editorial font-black text-[12px] tracking-tighter text-black uppercase leading-none">
+                      {profile.reach}
+                    </span>
+                  </div>
+                </div>
+
+                {/* Portrait Frame */}
+                <div className="relative aspect-[3/4] overflow-hidden bg-neutral-100 border border-black/5">
+                  <Image
+                    src={img?.imageUrl || "https://picsum.photos/seed/talent/600/800"}
+                    alt={profile.name}
+                    fill
+                    className="object-cover transition-transform duration-1000 group-hover:scale-105 grayscale hover:grayscale-0"
+                    data-ai-hint={img?.imageHint}
+                  />
+                  
+                  {/* Subtle overlay on hover */}
+                  <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 </div>
               </div>
             );
