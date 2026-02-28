@@ -19,14 +19,16 @@ export default function FeaturedProfiles() {
   return (
     <section className="bg-background pt-16 pb-32 overflow-hidden">
       <div className="container mx-auto px-6 max-w-[1600px]">
-        {/* Editorial Heading */}
-        <div className="relative w-full flex flex-col items-center justify-center mb-24">
-          <div className="absolute w-full h-[1.5px] bg-black/15 top-1/2 -translate-y-1/2 z-0" />
-          <div className="relative z-10 flex flex-col items-center justify-center bg-background px-8">
-            <span className="font-script text-[4vw] md:text-[3vw] lg:text-[2.2vw] text-black italic lowercase leading-none -mb-[0.6em] z-20">
+        {/* Exact Reference Typography Heading */}
+        <div className="relative w-full flex flex-col items-center justify-center mb-24 min-h-[25vw]">
+          {/* Horizontal Strike-through line */}
+          <div className="absolute w-full h-[1px] bg-black/20 top-1/2 -translate-y-1/2 z-0" />
+          
+          <div className="relative z-10 flex flex-col items-center justify-center">
+            <span className="font-script text-[12vw] md:text-[10vw] lg:text-[8.5vw] text-black italic leading-none -mb-[0.45em] z-20 select-none">
               Featured
             </span>
-            <h2 className="font-editorial font-black text-[14vw] md:text-[12vw] lg:text-[10vw] leading-none tracking-tighter uppercase text-black">
+            <h2 className="font-editorial font-black text-[14vw] md:text-[12vw] lg:text-[11vw] leading-none tracking-tighter uppercase text-black select-none">
               PROFILES
             </h2>
           </div>
@@ -64,15 +66,15 @@ function ProfileCard({ profile }: { profile: any }) {
 
   return (
     <div className="flex flex-col group cursor-pointer w-full">
-      <div className="flex justify-between items-start mb-4">
-        <h3 className="font-editorial font-black text-[11px] md:text-[12px] tracking-tight uppercase">
+      <div className="flex justify-between items-start mb-4 px-1">
+        <h3 className="font-editorial font-black text-[11px] md:text-[13px] tracking-tight uppercase text-black">
           {profile.name}
         </h3>
         <div className="flex flex-col items-end">
           <span className="font-editorial font-black text-[8px] tracking-tight text-black/40 uppercase leading-none mb-1">
             SOCIAL REACH
           </span>
-          <span className="font-editorial font-black text-[11px] md:text-[12px] tracking-tight text-black uppercase leading-none">
+          <span className="font-editorial font-black text-[11px] md:text-[13px] tracking-tight text-black uppercase leading-none">
             {profile.reach}
           </span>
         </div>
