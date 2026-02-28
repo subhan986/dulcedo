@@ -94,10 +94,10 @@ export default function Footer() {
           ))}
         </div>
 
-        {/* Central Logo Symbol with Animation */}
-        <div className="flex justify-center mb-40">
-          <div className="relative w-40 h-40 md:w-56 md:h-56 flex items-center justify-center">
-             <svg viewBox="0 0 100 100" className="w-full h-full text-primary/60">
+        {/* Central Logo Symbol with Animation - INCREASED SIZE */}
+        <div className="flex justify-center mb-48">
+          <div className="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 flex items-center justify-center">
+             <svg viewBox="0 0 100 100" className="w-full h-full text-primary/80">
               <ellipse 
                 cx="50" 
                 cy="50" 
