@@ -66,7 +66,7 @@ export default function Footer() {
       <div className="container mx-auto max-w-[1600px]">
         {/* Large Branded Header */}
         <div className="mb-20 text-center">
-          <h2 className="text-[18vw] font-black font-editorial leading-none tracking-tighter gold-gradient opacity-90 select-none">
+          <h2 className="text-[18vw] font-black font-editorial leading-none tracking-tighter text-primary opacity-90 select-none">
             DULCEDO
           </h2>
         </div>
@@ -75,7 +75,7 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-x-8 gap-y-12 mb-40">
           {linkSections.map((section) => (
             <div key={section.title} className="space-y-6">
-              <h4 className="font-editorial text-[10px] font-black tracking-[0.2em] text-white uppercase opacity-60">
+              <h4 className="font-editorial text-[10px] font-black tracking-[0.2em] text-primary uppercase">
                 {section.title}
               </h4>
               <ul className="space-y-3">
@@ -109,7 +109,7 @@ export default function Footer() {
           {/* Newsletter */}
           <div className="lg:col-span-5 space-y-8">
             <div className="space-y-4">
-              <h4 className="font-editorial text-[10px] font-black tracking-[0.2em] text-white uppercase">
+              <h4 className="font-editorial text-[10px] font-black tracking-[0.2em] text-primary uppercase">
                 NEWSLETTER
               </h4>
               <p className="font-body text-[14px] text-white/50 leading-relaxed max-w-[400px]">
@@ -134,7 +134,7 @@ export default function Footer() {
           <div className="lg:col-span-7 grid grid-cols-1 md:grid-cols-3 gap-10">
             {locations.map((loc) => (
               <div key={loc.city} className="space-y-4">
-                <h4 className="font-editorial text-[10px] font-black tracking-[0.2em] text-white uppercase">
+                <h4 className="font-editorial text-[10px] font-black tracking-[0.2em] text-primary uppercase">
                   {loc.city}
                 </h4>
                 <div className="space-y-1">
