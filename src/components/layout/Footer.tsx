@@ -1,4 +1,3 @@
-
 "use client";
 
 import Link from "next/link";
@@ -94,9 +93,9 @@ export default function Footer() {
           ))}
         </div>
 
-        {/* Central Logo Symbol with Animation - INCREASED SIZE */}
+        {/* Central Logo Symbol with Animation */}
         <div className="flex justify-center mb-48">
-          <div className="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 flex items-center justify-center">
+          <div className="relative w-80 h-80 md:w-[450px] md:h-[450px] lg:w-[550px] lg:h-[550px] flex items-center justify-center">
              <svg viewBox="0 0 100 100" className="w-full h-full text-primary/80">
               <ellipse 
                 cx="50" 
