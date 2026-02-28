@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -65,7 +66,7 @@ export default function Footer() {
       <div className="container mx-auto max-w-[1600px]">
         {/* Large Branded Header */}
         <div className="mb-20 text-center">
-          <h2 className="text-[18vw] font-black font-editorial leading-none tracking-tighter text-primary select-none uppercase">
+          <h2 className="text-[18vw] font-serif font-light leading-none tracking-tighter text-primary select-none uppercase">
             DULCEDO
           </h2>
         </div>
@@ -94,8 +95,8 @@ export default function Footer() {
         </div>
 
         {/* Central Logo Symbol with Animation */}
-        <div className="flex justify-center mb-24">
-          <div className="relative w-96 h-96 md:w-[500px] md:h-[500px] lg:w-[650px] lg:h-[650px] flex items-center justify-center">
+        <div className="flex justify-center mb-12">
+          <div className="relative w-[300px] h-[300px] md:w-[450px] md:h-[450px] lg:w-[600px] lg:h-[600px] flex items-center justify-center">
              <svg viewBox="0 0 100 100" className="w-full h-full text-primary/80">
               <ellipse 
                 cx="50" 
@@ -106,6 +107,7 @@ export default function Footer() {
                 stroke="currentColor" 
                 strokeWidth="0.8" 
                 className="animate-slow-spin"
+                style={{ animationDuration: '4s' }}
               />
               <ellipse 
                 cx="50" 
@@ -116,6 +118,7 @@ export default function Footer() {
                 stroke="currentColor" 
                 strokeWidth="0.8" 
                 className="animate-slow-spin-reverse"
+                style={{ animationDuration: '6s' }}
               />
             </svg>
           </div>
