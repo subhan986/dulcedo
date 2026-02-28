@@ -21,9 +21,9 @@ export default function Hero() {
   }, [heroImages.length]);
 
   return (
-    <div className="bg-[#050505]">
+    <div className="relative">
       {/* Slideshow Hero Section */}
-      <section className="relative min-h-[90vh] flex flex-col items-center justify-center px-6 overflow-hidden pt-20">
+      <section className="relative min-h-[90vh] flex flex-col items-center justify-center px-6 overflow-hidden pt-20 bg-[#050505]">
         {/* Editorial Background Geometry */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-20">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[150%] aspect-square border border-primary/10 rounded-full scale-150" />
@@ -90,7 +90,7 @@ export default function Hero() {
       </section>
 
       {/* Culture Statement Section - Merged with Hero */}
-      <section className="relative py-32 px-6 flex flex-col items-center justify-center overflow-hidden">
+      <section className="relative py-32 px-6 flex flex-col items-center justify-center overflow-hidden bg-[#050505]">
         {/* Continued Geometry */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-10">
            <div className="absolute top-1/2 left-0 w-[100%] aspect-square border-l border-primary/20 rounded-full -translate-x-1/2" />
@@ -106,17 +106,17 @@ export default function Hero() {
             LEGACY.
           </h2>
 
-          {/* Branding Block Box */}
-          <div className="relative mx-auto w-full max-w-lg bg-primary pt-12 pb-16 px-8 flex flex-col items-center">
-             <span className="text-4xl md:text-5xl font-light tracking-tight text-black font-serif uppercase mb-6">
+          {/* Branding Block Box - Elongated and overlapping the next section */}
+          <div className="relative mx-auto w-full max-w-lg bg-primary pt-20 pb-32 px-10 flex flex-col items-center -mb-48 z-20 shadow-2xl">
+             <span className="text-4xl md:text-5xl font-light tracking-tight text-black font-serif uppercase mb-8">
               DULCEDO
             </span>
-            <p className="text-black font-editorial text-[10px] leading-relaxed tracking-widest font-bold max-w-[280px] uppercase">
+            <p className="text-black font-editorial text-[10px] leading-relaxed tracking-widest font-bold max-w-[280px] uppercase text-center">
               DULCEDO® IS A CULTURE-FIRST AGENCY ELEVATING TALENT THROUGH BRAND PARTNERSHIPS, CREATIVE GROWTH, AND GLOBAL INFLUENCE.
             </p>
             
             {/* Visual transition element at the bottom of the box */}
-            <div className="absolute bottom-4 left-1/2 -translate-x-1/2">
+            <div className="absolute bottom-8 left-1/2 -translate-x-1/2">
                <div className="w-10 h-10 border border-black/20 rounded-full flex items-center justify-center">
                   <div className="w-1.5 h-1.5 bg-black rounded-full" />
                </div>
