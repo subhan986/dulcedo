@@ -71,7 +71,7 @@ export default function Footer() {
         </div>
 
         {/* Link Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-x-8 gap-y-12 mb-40">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-x-8 gap-y-12 mb-20">
           {linkSections.map((section) => (
             <div key={section.title} className="space-y-6">
               <h4 className="font-editorial text-[10px] font-black tracking-[0.2em] text-primary uppercase">
@@ -94,8 +94,8 @@ export default function Footer() {
         </div>
 
         {/* Central Logo Symbol with Animation */}
-        <div className="flex justify-center mb-48">
-          <div className="relative w-80 h-80 md:w-[450px] md:h-[450px] lg:w-[550px] lg:h-[550px] flex items-center justify-center">
+        <div className="flex justify-center mb-24">
+          <div className="relative w-96 h-96 md:w-[500px] md:h-[500px] lg:w-[650px] lg:h-[650px] flex items-center justify-center">
              <svg viewBox="0 0 100 100" className="w-full h-full text-primary/80">
               <ellipse 
                 cx="50" 
@@ -122,7 +122,7 @@ export default function Footer() {
         </div>
 
         {/* Newsletter and Locations */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 mb-20">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 mb-12">
           {/* Newsletter */}
           <div className="lg:col-span-5 space-y-8">
             <div className="space-y-4">
