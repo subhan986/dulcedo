@@ -26,7 +26,7 @@ export default function FeaturedProfiles() {
             <span className="font-script text-[4vw] md:text-[3vw] lg:text-[2.2vw] text-black italic lowercase leading-none -mb-[0.6em] z-20">
               Featured
             </span>
-            <h2 className="font-editorial font-black text-[10vw] md:text-[8vw] lg:text-[6.5vw] leading-none tracking-tighter uppercase text-black">
+            <h2 className="font-editorial font-black text-[14vw] md:text-[12vw] lg:text-[10vw] leading-none tracking-tighter uppercase text-black">
               PROFILES
             </h2>
           </div>
