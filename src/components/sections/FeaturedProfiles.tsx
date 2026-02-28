@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -15,11 +14,9 @@ const PROFILES = [
 
 export default function FeaturedProfiles() {
   return (
-    <section className="bg-white pt-16 pb-32 overflow-hidden">
+    <section className="bg-background pt-16 pb-32 overflow-hidden">
       <div className="container mx-auto px-6">
-        {/* Editorial Heading Structure */}
         <div className="relative w-full flex flex-col items-center justify-center mb-24">
-          {/* Prominent horizontal line */}
           <div className="absolute top-[55%] left-[-20vw] right-[-20vw] h-[1.5px] bg-black/20 z-0" />
           
           <div className="relative z-10 flex flex-col items-center">
@@ -32,13 +29,11 @@ export default function FeaturedProfiles() {
           </div>
         </div>
 
-        {/* Profiles Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-24">
           {PROFILES.map((profile, i) => {
             const img = PlaceHolderImages.find((p) => p.id === profile.id);
             return (
               <div key={i} className="flex flex-col group cursor-pointer">
-                {/* Profile Header */}
                 <div className="flex justify-between items-end mb-4 border-b border-black/10 pb-4">
                   <div className="flex flex-col">
                     <h3 className="font-editorial font-black text-[13px] tracking-tight uppercase">
@@ -55,7 +50,6 @@ export default function FeaturedProfiles() {
                   </div>
                 </div>
 
-                {/* Portrait Frame */}
                 <div className="relative aspect-[3/4] overflow-hidden bg-neutral-100 border border-black/5">
                   <Image
                     src={img?.imageUrl || "https://picsum.photos/seed/talent/600/800"}
@@ -64,8 +58,6 @@ export default function FeaturedProfiles() {
                     className="object-cover transition-transform duration-1000 group-hover:scale-105 grayscale hover:grayscale-0"
                     data-ai-hint={img?.imageHint}
                   />
-                  
-                  {/* Subtle overlay on hover */}
                   <div className="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 </div>
               </div>

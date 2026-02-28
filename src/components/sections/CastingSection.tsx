@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Button } from "@/components/ui/button";
@@ -11,7 +10,7 @@ export default function CastingSection() {
   ];
 
   return (
-    <section className="bg-white py-24 border-t border-black/5">
+    <section className="bg-background py-24 border-t border-black/5">
       <div className="container mx-auto px-6 text-center">
         <h2 className="text-4xl md:text-6xl font-black font-editorial tracking-tighter mb-6 uppercase">
           Cast Your Profiles

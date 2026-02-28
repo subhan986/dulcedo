@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -18,10 +17,9 @@ export default function TalentCategories() {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
 
   return (
-    <section className="bg-white pt-64 pb-20 md:pt-80 md:pb-32 relative overflow-hidden flex flex-col items-center justify-center min-h-[80vh]">
+    <section className="bg-background pt-64 pb-20 md:pt-80 md:pb-32 relative overflow-hidden flex flex-col items-center justify-center min-h-[80vh]">
       
       <div className="container mx-auto px-6 relative flex flex-col items-center justify-center">
-        {/* Categories Stack */}
         <div className="relative z-10 flex flex-col items-center w-full">
           <div className="flex flex-col w-full max-w-[800px]">
             {CATEGORIES.map((cat, idx) => (
@@ -31,7 +29,6 @@ export default function TalentCategories() {
                 onMouseLeave={() => setHoveredIndex(null)}
                 className="relative w-full group cursor-pointer py-4 flex justify-center"
               >
-                {/* Full-width Inversion Background */}
                 <div 
                   className={cn(
                     "absolute top-0 left-1/2 -translate-x-1/2 w-[100vw] h-full bg-black transition-transform duration-500 ease-in-out -z-10 scale-y-0 group-hover:scale-y-100",
@@ -41,7 +38,7 @@ export default function TalentCategories() {
                 
                 <h2 
                   className={cn(
-                    "text-[8vw] md:text-[6.5vw] font-bold font-editorial leading-[0.8] tracking-[-0.08em] transition-all duration-500 uppercase select-none text-center mix-blend-difference",
+                    "text-[8vw] md:text-[6.5vw] font-bold font-editorial leading-[0.8] tracking-[-0.08em] transition-all duration-500 uppercase select-none text-center",
                     hoveredIndex === idx ? "text-white" : "text-black"
                   )}
                 >
@@ -51,7 +48,6 @@ export default function TalentCategories() {
                   )}
                 </h2>
 
-                {/* Individual Editorial Portrait - Anchored to specific row */}
                 <div 
                   className={cn(
                     "absolute right-[-15%] top-1/2 -translate-y-1/2 pointer-events-none z-20 transition-all duration-500 ease-out hidden xl:block",
@@ -77,9 +73,8 @@ export default function TalentCategories() {
             ))}
           </div>
 
-          {/* Minimal Agency Statement */}
           <div className="mt-24 px-6 text-center max-w-[800px]">
-            <p className="text-[10px] md:text-[11px] font-black font-editorial tracking-[0.2em] uppercase leading-tight text-black">
+            <p className="text-[11px] font-black font-editorial tracking-[0.2em] uppercase leading-tight text-black">
               DULCEDO® IS A FULL-SERVICE TALENT MANAGEMENT AGENCY WITH TEAMS AND OFFICES<br className="hidden md:block" />
               IN LOS ANGELES, NEW YORK CITY, MIAMI, TORONTO AND MONTREAL.
             </p>
