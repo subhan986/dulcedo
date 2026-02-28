@@ -133,9 +133,6 @@ export default function Hero() {
           </div>
         </div>
       </section>
-      
-      {/* Spacer to allow the overlap to breathe */}
-      <div className="h-64 bg-background" />
     </div>
   );
 }
