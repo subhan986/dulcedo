@@ -12,6 +12,7 @@ import Footer from "@/components/layout/Footer";
 import LoadingScreen from "@/components/layout/LoadingScreen";
 import { Toaster } from "@/components/ui/toaster";
 import { cn } from "@/lib/utils";
+import { ScrollReveal } from "@/components/ui/ScrollReveal";
 
 export default function Home() {
   const [isLoading, setIsLoading] = useState(true);
@@ -30,10 +31,22 @@ export default function Home() {
         
         <main className="flex-grow">
           <Hero />
-          <TalentCategories />
-          <FeaturedProfiles />
-          <CastingSection />
-          <ArticlesSection />
+          
+          <ScrollReveal>
+            <TalentCategories />
+          </ScrollReveal>
+          
+          <ScrollReveal delay={100}>
+            <FeaturedProfiles />
+          </ScrollReveal>
+          
+          <ScrollReveal delay={200}>
+            <CastingSection />
+          </ScrollReveal>
+          
+          <ScrollReveal delay={100}>
+            <ArticlesSection />
+          </ScrollReveal>
         </main>
         
         <Footer />
