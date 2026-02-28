@@ -1,6 +1,7 @@
 
 "use client";
 
+import { useState } from "react";
 import Navbar from "@/components/layout/Navbar";
 import Hero from "@/components/sections/Hero";
 import TalentCategories from "@/components/sections/TalentCategories";
@@ -8,23 +9,36 @@ import FeaturedProfiles from "@/components/sections/FeaturedProfiles";
 import CastingSection from "@/components/sections/CastingSection";
 import ArticlesSection from "@/components/sections/ArticlesSection";
 import Footer from "@/components/layout/Footer";
+import LoadingScreen from "@/components/layout/LoadingScreen";
 import { Toaster } from "@/components/ui/toaster";
+import { cn } from "@/lib/utils";
 
 export default function Home() {
+  const [isLoading, setIsLoading] = useState(true);
+
   return (
-    <div className="min-h-screen flex flex-col bg-background">
-      <Navbar />
+    <>
+      {isLoading && <LoadingScreen onFinished={() => setIsLoading(false)} />}
       
-      <main className="flex-grow">
-        <Hero />
-        <TalentCategories />
-        <FeaturedProfiles />
-        <CastingSection />
-        <ArticlesSection />
-      </main>
-      
-      <Footer />
-      <Toaster />
-    </div>
+      <div 
+        className={cn(
+          "min-h-screen flex flex-col bg-background transition-opacity duration-1000",
+          isLoading ? "opacity-0 h-screen overflow-hidden" : "opacity-100"
+        )}
+      >
+        <Navbar />
+        
+        <main className="flex-grow">
+          <Hero />
+          <TalentCategories />
+          <FeaturedProfiles />
+          <CastingSection />
+          <ArticlesSection />
+        </main>
+        
+        <Footer />
+        <Toaster />
+      </div>
+    </>
   );
 }
