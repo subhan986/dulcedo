@@ -28,19 +28,19 @@ export default function TalentCategories() {
   }, []);
 
   return (
-    <section className="bg-white py-32 relative overflow-hidden flex flex-col items-center justify-center min-h-[80vh]">
+    <section className="bg-white py-48 md:py-64 relative overflow-hidden flex flex-col items-center justify-center min-h-[90vh]">
       
-      {/* Floating Image on Hover */}
+      {/* Floating Image Reveal - Only visible on desktop hover */}
       <div 
-        className="pointer-events-none fixed z-50 transition-all duration-300 ease-out"
+        className="pointer-events-none fixed z-50 transition-all duration-300 ease-out hidden md:block"
         style={{ 
           opacity: hoveredIndex !== null ? 1 : 0,
           left: mousePos.x,
           top: mousePos.y,
-          transform: `translate(-50%, -50%) rotate(${hoveredIndex !== null ? (hoveredIndex % 2 === 0 ? 4 : -4) : 0}deg) scale(${hoveredIndex !== null ? 1 : 0.8})`
+          transform: `translate(-50%, -50%) rotate(${hoveredIndex !== null ? (hoveredIndex % 2 === 0 ? 3 : -3) : 0}deg) scale(${hoveredIndex !== null ? 1 : 0.8})`
         }}
       >
-        <div className="relative w-[220px] md:w-[320px] aspect-[3/4] overflow-hidden shadow-[0_40px_80px_rgba(0,0,0,0.4)] border-[8px] border-white bg-neutral-200">
+        <div className="relative w-[300px] aspect-[3/4] overflow-hidden shadow-[0_50px_100px_rgba(0,0,0,0.5)] border-[10px] border-white bg-neutral-100">
           {CATEGORIES.map((cat, idx) => {
             const img = PlaceHolderImages.find(p => p.id === cat.imageId);
             return (
@@ -60,47 +60,45 @@ export default function TalentCategories() {
         </div>
       </div>
 
-      {/* Categories List */}
-      <div className="w-full relative z-10">
-        <div className="flex flex-col">
+      {/* Categories Stack */}
+      <div className="w-full relative z-10 flex flex-col items-center">
+        <div className="flex flex-col w-full">
           {CATEGORIES.map((cat, idx) => (
             <div
               key={cat.name}
               onMouseEnter={() => setHoveredIndex(idx)}
               onMouseLeave={() => setHoveredIndex(null)}
-              className="relative w-full group cursor-pointer py-4 md:py-6 transition-colors duration-300"
+              className="relative w-full group cursor-pointer py-1 md:py-2 flex justify-center"
             >
-              {/* The "Line" - Hover Background */}
+              {/* Full-width Inversion Background */}
               <div 
                 className={cn(
-                  "absolute inset-0 bg-black transition-all duration-500 ease-out -z-10 origin-center",
-                  hoveredIndex === idx ? "opacity-100 scale-y-110" : "opacity-0 scale-y-0"
+                  "absolute inset-x-0 h-full bg-black transition-all duration-500 ease-in-out -z-10 scale-y-0 group-hover:scale-y-110",
+                  hoveredIndex === idx ? "opacity-100" : "opacity-0"
                 )}
               />
               
-              <div className="container mx-auto px-6 flex justify-center">
-                <h2 
-                  className={cn(
-                    "text-[10vw] md:text-[8vw] font-black font-editorial leading-[0.75] tracking-[-0.06em] transition-all duration-500 uppercase select-none",
-                    hoveredIndex === idx ? "text-white scale-105" : "text-black scale-100"
-                  )}
-                >
-                  {cat.name}
-                  {cat.hasPlus && (
-                    <span className="text-[0.4em] font-black tracking-tighter align-top ml-2">(+)</span>
-                  )}
-                </h2>
-              </div>
+              <h2 
+                className={cn(
+                  "text-[10vw] md:text-[8.5vw] font-black font-editorial leading-[0.85] tracking-[-0.07em] transition-all duration-500 uppercase select-none text-center",
+                  hoveredIndex === idx ? "text-white scale-105" : "text-black scale-100"
+                )}
+              >
+                {cat.name}
+                {cat.hasPlus && (
+                  <span className="text-[0.4em] font-black tracking-tighter align-top ml-2 text-inherit">(+)</span>
+                )}
+              </h2>
             </div>
           ))}
         </div>
-      </div>
 
-      {/* Agency Statement */}
-      <div className="mt-24 px-6 relative z-10">
-        <p className="text-[9px] font-black font-editorial tracking-[0.2em] text-center max-w-[800px] mx-auto uppercase leading-tight text-black/30">
-          DULCEDO® IS A FULL-SERVICE TALENT MANAGEMENT AGENCY WITH TEAMS AND OFFICES IN LOS ANGELES, NEW YORK CITY, MIAMI, TORONTO AND MONTREAL.
-        </p>
+        {/* Minimal Agency Statement */}
+        <div className="mt-48 px-6 text-center max-w-[900px]">
+          <p className="text-[9px] md:text-[10px] font-black font-editorial tracking-[0.3em] uppercase leading-relaxed text-black/25">
+            DULCEDO® IS A FULL-SERVICE TALENT MANAGEMENT AGENCY WITH TEAMS AND OFFICES IN LOS ANGELES, NEW YORK CITY, MIAMI, TORONTO AND MONTREAL.
+          </p>
+        </div>
       </div>
     </section>
   );
