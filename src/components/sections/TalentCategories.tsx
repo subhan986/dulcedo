@@ -1,51 +1,93 @@
 
 "use client";
 
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { cn } from "@/lib/utils";
+
+const CATEGORIES = [
+  { name: "MODELS", hasPlus: true, imageId: "talent-1" },
+  { name: "INFLUENCERS", hasPlus: false, imageId: "talent-2" },
+  { name: "ATHLETES", hasPlus: false, imageId: "talent-3" },
+  { name: "ENTERTAINERS", hasPlus: false, imageId: "talent-5" },
+  { name: "GAMERS", hasPlus: false, imageId: "talent-4" },
+];
 
 export default function TalentCategories() {
-  const categories = ["INFLUENCERS", "ATHLETES", "ENTERTAINERS", "GAMERS"];
-  const img = PlaceHolderImages.find(p => p.id === "talent-5");
+  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+  const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
+
+  // Update mouse position for floating image effect
+  useEffect(() => {
+    const handleMouseMove = (e: MouseEvent) => {
+      setMousePos({ x: e.clientX, y: e.clientY });
+    };
+    window.addEventListener("mousemove", handleMouseMove);
+    return () => window.removeEventListener("mousemove", handleMouseMove);
+  }, []);
 
   return (
-    <section className="bg-white pt-[380px] pb-24 relative overflow-hidden">
-      <div className="container mx-auto px-6 relative">
-        <div className="flex flex-col items-center">
-          {/* First row with black bar background */}
-          <div className="relative w-full flex items-center justify-center mb-[-1.5vw]">
-             {/* The Black Bar spanning full viewport width */}
-            <div className="absolute inset-y-0 -left-[100vw] -right-[100vw] bg-black z-0" />
-            <h2 className="relative z-10 text-[14vw] md:text-[11vw] lg:text-[10vw] font-black font-editorial leading-[0.8] tracking-[-0.06em] text-white select-none py-6 uppercase">
-              MODELS <span className="text-[0.4em] font-black tracking-tight align-top">(+)</span>
-            </h2>
-          </div>
-
-          {/* Other rows */}
-          <div className="flex flex-col items-center">
-            {categories.map((cat) => (
-              <h2 key={cat} className="text-[14vw] md:text-[11vw] lg:text-[10vw] font-black font-editorial leading-[0.8] tracking-[-0.06em] text-black select-none uppercase">
-                {cat}
-              </h2>
-            ))}
-          </div>
-        </div>
-
-        {/* Overlapping Image - Right side */}
-        <div className="absolute right-[2%] md:right-[5%] lg:right-[10%] top-[-100px] w-[35vw] md:w-[25vw] lg:w-[18vw] aspect-[3/4] z-20 shadow-[30px_30px_60px_-15px_rgba(0,0,0,0.3)] border border-white/10 hidden md:block">
-           <Image
-              src={img?.imageUrl || "https://picsum.photos/seed/talent/600/800"}
-              alt="Editorial Portrait"
-              fill
-              className="object-cover grayscale"
-              data-ai-hint="fashion portrait"
-           />
+    <section className="bg-[#f2f2f2] py-40 relative overflow-hidden flex flex-col items-center justify-center">
+      {/* Floating Image on Hover */}
+      <div 
+        className="pointer-events-none fixed z-50 transition-opacity duration-300 ease-out"
+        style={{ 
+          opacity: hoveredIndex !== null ? 1 : 0,
+          left: mousePos.x,
+          top: mousePos.y,
+          transform: "translate(-50%, -50%)"
+        }}
+      >
+        <div className="relative w-[300px] md:w-[400px] aspect-[3/4] overflow-hidden shadow-2xl">
+          {CATEGORIES.map((cat, idx) => {
+            const img = PlaceHolderImages.find(p => p.id === cat.imageId);
+            return (
+              <Image
+                key={cat.name}
+                src={img?.imageUrl || ""}
+                alt={cat.name}
+                fill
+                className={cn(
+                  "object-cover transition-opacity duration-500 grayscale",
+                  hoveredIndex === idx ? "opacity-100" : "opacity-0"
+                )}
+                data-ai-hint="editorial portrait"
+              />
+            );
+          })}
         </div>
       </div>
 
-      {/* Bottom Agency Statement */}
-      <div className="mt-40 px-6">
-        <p className="text-[9px] md:text-[10px] font-black font-editorial tracking-tight text-center max-w-[500px] mx-auto uppercase leading-tight text-black">
+      {/* Categories List */}
+      <div className="container mx-auto px-6 relative z-10">
+        <div className="flex flex-col items-center">
+          {CATEGORIES.map((cat, idx) => (
+            <div
+              key={cat.name}
+              onMouseEnter={() => setHoveredIndex(idx)}
+              onMouseLeave={() => setHoveredIndex(null)}
+              className="relative group cursor-pointer"
+            >
+              <h2 
+                className={cn(
+                  "text-[10vw] md:text-[8vw] font-black font-editorial leading-[0.85] tracking-[-0.05em] transition-all duration-300 uppercase select-none",
+                  hoveredIndex === idx ? "text-white mix-blend-difference" : "text-black"
+                )}
+              >
+                {cat.name}
+                {cat.hasPlus && (
+                  <span className="text-[0.4em] font-black tracking-tight align-top ml-2">(+)</span>
+                )}
+              </h2>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Agency Statement */}
+      <div className="mt-32 px-6 relative z-10">
+        <p className="text-[9px] md:text-[10px] font-black font-editorial tracking-tight text-center max-w-[600px] mx-auto uppercase leading-tight text-black opacity-80">
           DULCEDO® IS A FULL-SERVICE TALENT MANAGEMENT AGENCY WITH TEAMS AND OFFICES <br className="hidden md:block" />
           IN LOS ANGELES, NEW YORK CITY, MIAMI, TORONTO AND MONTREAL.
         </p>
