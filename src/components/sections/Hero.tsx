@@ -5,6 +5,7 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { cn } from "@/lib/utils";
+import { ChevronRight } from "lucide-react";
 
 export default function Hero() {
   const heroImageIds = ["hero-logo", "talent-1", "talent-5", "article-1"];
@@ -39,7 +40,7 @@ export default function Hero() {
           </div>
 
           {/* Central Image Container - 9:16 Aspect Ratio */}
-          <div className="relative w-[50vw] md:w-[20vw] lg:w-[15vw] aspect-[9/16] overflow-hidden shadow-[0_0_100px_rgba(0,0,0,0.9)] border border-white/5 bg-neutral-900 group">
+          <div className="relative w-[45vw] md:w-[22vw] lg:w-[18vw] aspect-[9/16] overflow-hidden shadow-[0_0_100px_rgba(0,0,0,0.9)] border border-white/5 bg-neutral-900">
             {heroImages.map((img, index) => (
               <div
                 key={img?.id}
@@ -69,12 +70,6 @@ export default function Hero() {
           </div>
         </div>
         
-        {/* Mobile Branding Support */}
-        <div className="lg:hidden mt-12 flex items-center justify-between w-full max-w-[60vw]">
-          <span className="font-editorial text-[9px] tracking-[0.4em] text-primary font-bold">WE ARE</span>
-          <span className="font-editorial text-[9px] tracking-[0.4em] text-primary font-bold uppercase">Dulcedo®</span>
-        </div>
-
         {/* Slide Indicator */}
         <div className="absolute bottom-12 left-1/2 -translate-x-1/2 flex gap-3 z-30">
           {heroImages.map((_, i) => (
@@ -89,15 +84,10 @@ export default function Hero() {
         </div>
       </section>
 
-      {/* Culture Statement Section - Merged with Hero */}
+      {/* Culture Statement Section */}
       <section className="relative py-32 px-6 flex flex-col items-center justify-center bg-[#050505]">
-        {/* Continued Geometry */}
-        <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-10">
-           <div className="absolute top-1/2 left-0 w-[100%] aspect-square border-l border-primary/20 rounded-full -translate-x-1/2" />
-        </div>
-
         <div className="container mx-auto max-w-6xl text-center relative z-10">
-          <h2 className="font-editorial text-[7vw] md:text-[6.5vw] lg:text-[5.5vw] font-black leading-[0.9] tracking-[-0.04em] text-primary mb-24">
+          <h2 className="font-editorial text-[7vw] md:text-[6.5vw] lg:text-[5.5vw] font-black leading-[0.9] tracking-[-0.04em] text-primary mb-32 uppercase">
             WE ELEVATE VOICES<br />
             THAT SHAPE<br />
             CULTURE: BUILDING<br />
@@ -106,24 +96,46 @@ export default function Hero() {
             LEGACY.
           </h2>
 
-          {/* Branding Block Box - Elongated and overlapping the next section */}
-          <div className="relative mx-auto w-full max-w-lg bg-primary pt-20 pb-32 px-10 flex flex-col items-center -mb-48 z-20 shadow-2xl">
-             <span className="text-4xl md:text-5xl font-light tracking-tight text-black font-serif uppercase mb-8">
+          {/* Branding Block Box - Matching the provided design */}
+          <div className="relative mx-auto w-full max-w-[400px] bg-primary pt-10 pb-16 px-6 flex flex-col items-center -mb-[350px] z-20 shadow-2xl border border-black/5">
+            {/* Logo */}
+             <span className="text-5xl md:text-6xl font-black tracking-tighter text-black font-serif uppercase mb-2">
               DULCEDO
             </span>
-            <p className="text-black font-editorial text-[10px] leading-relaxed tracking-widest font-bold max-w-[280px] uppercase text-center">
+            
+            {/* Description */}
+            <p className="text-black font-editorial text-[9px] leading-tight tracking-widest font-black max-w-[280px] uppercase text-center mb-16">
               DULCEDO® IS A CULTURE-FIRST AGENCY ELEVATING TALENT THROUGH BRAND PARTNERSHIPS, CREATIVE GROWTH, AND GLOBAL INFLUENCE.
             </p>
             
-            {/* Visual transition element at the bottom of the box */}
-            <div className="absolute bottom-8 left-1/2 -translate-x-1/2">
-               <div className="w-10 h-10 border border-black/20 rounded-full flex items-center justify-center">
-                  <div className="w-1.5 h-1.5 bg-black rounded-full" />
-               </div>
+            {/* Central Icon */}
+            <div className="relative w-24 h-24 mb-20 flex items-center justify-center">
+              <svg viewBox="0 0 100 100" className="w-full h-full text-black/80">
+                <ellipse cx="50" cy="50" rx="25" ry="40" fill="none" stroke="currentColor" strokeWidth="1" transform="rotate(20 50 50)" />
+                <ellipse cx="50" cy="50" rx="25" ry="40" fill="none" stroke="currentColor" strokeWidth="1" transform="rotate(-20 50 50)" />
+              </svg>
+            </div>
+            
+            {/* Navigation Buttons */}
+            <div className="flex flex-col items-center gap-3 w-full">
+              <div className="flex gap-2 w-full justify-center">
+                <button className="flex items-center gap-2 px-6 py-2.5 border border-black/40 rounded-full text-[10px] font-editorial font-bold uppercase tracking-widest hover:bg-black hover:text-primary transition-all">
+                  Manifesto <ChevronRight className="w-3 h-3" />
+                </button>
+                <button className="flex items-center gap-2 px-6 py-2.5 border border-black/40 rounded-full text-[10px] font-editorial font-bold uppercase tracking-widest hover:bg-black hover:text-primary transition-all">
+                  History <ChevronRight className="w-3 h-3" />
+                </button>
+              </div>
+              <button className="flex items-center gap-2 px-8 py-2.5 border border-black/40 rounded-full text-[10px] font-editorial font-bold uppercase tracking-widest hover:bg-black hover:text-primary transition-all">
+                Our Vision <ChevronRight className="w-3 h-3" />
+              </button>
             </div>
           </div>
         </div>
       </section>
+      
+      {/* Spacer to allow the overlap to breathe */}
+      <div className="h-64 bg-background" />
     </div>
   );
 }
