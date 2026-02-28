@@ -3,62 +3,68 @@
     {
       "id": "hero-logo",
       "description": "Editorial portrait for hero section",
-      "imageUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlZGl0b3JpYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzIxODQwOTZ8MA&ixlib=rb-4.1.0&q=80&w=400",
+      "imageUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHxfZWRpdG9yaWFsJTIwcG9ydHJhaXR8ZW58MHx8fDE3NzIxODQwOTZ8MA&ixlib=rb-4.1.0&q=80&w=400",
       "imageHint": "editorial portrait"
     },
     {
       "id": "talent-1",
       "description": "Model profile 1",
-      "imageUrl": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmYXNoaW9uJTIwbW9kZWx8ZW58MHx8fHwxNzcyMTg0MDk2fDA&ixlib=rb-4.1.0&q=80&w=800",
+      "imageUrl": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHxmYXNoaW9uJTIwbW9kZWx8ZW58MHx8fDE3NzIxODQwOTZ8MA&ixlib=rb-4.1.0&q=80&w=800",
       "imageHint": "fashion model"
     },
     {
       "id": "talent-2",
       "description": "Model profile 2",
-      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYWxlJTIwbW9kZWx8ZW58MHx8fHwxNzcyMTg0MDk2fDA&ixlib=rb-4.1.0&q=80&w=800",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHxtYWxlJTIwbW9kZWx8ZW58MHx8fDE3NzIxODQwOTZ8MA&ixlib=rb-4.1.0&q=80&w=800",
       "imageHint": "male model"
     },
     {
       "id": "talent-3",
       "description": "Model profile 3",
-      "imageUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmZW1hbGUlMjBtb2RlbHxlbnwwfHx8fDE3NzIxODQwOTZ8MA&ixlib=rb-4.1.0&q=80&w=800",
+      "imageUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHxmZW1hbGUlMjBtb2RlbHxlbnwwfHx8fDE3NzIxODQwOTZ8MA&ixlib=rb-4.1.0&q=80&w=800",
       "imageHint": "female model"
     },
     {
       "id": "talent-4",
       "description": "Model profile 4",
-      "imageUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb258ZW58MHx8fHwxNzcyMTg0MDk2fDA&ixlib=rb-4.1.0&q=80&w=800",
+      "imageUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHxwZXJzb258ZW58MHx8fDE3NzIxODQwOTZ8MA&ixlib=rb-4.1.0&q=80&w=800",
       "imageHint": "fashion portrait"
     },
     {
       "id": "talent-5",
       "description": "Model profile 5",
-      "imageUrl": "https://images.unsplash.com/photo-1517841905240-472988babdf9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2RlbHxlbnwwfHx8fDE3NzIxODQwOTZ8MA&ixlib=rb-4.1.0&q=80&w=800",
+      "imageUrl": "https://images.unsplash.com/photo-1517841905240-472988babdf9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHxtb2RlbHxlbnwwfHx8fDE3NzIxODQwOTZ8MA&ixlib=rb-4.1.0&q=80&w=800",
       "imageHint": "editorial fashion"
     },
     {
       "id": "talent-6",
       "description": "Model profile 6",
-      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc3MjE4NDA5Nnww&ixlib=rb-4.1.0&q=80&w=800",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHxtYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc3MjE4NDA5Nnww&ixlib=rb-4.1.0&q=80&w=800",
       "imageHint": "man smiling"
     },
     {
       "id": "article-1",
       "description": "Editorial article image 1",
-      "imageUrl": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmYXNoaW9uJTIwc2hvd3xlbnwwfHx8fDE3NzIxODQwOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHxmYXNoaW9uJTIwc2hvd3xlbnwwfHx8fDE3NzIxODQwOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "fashion show"
     },
     {
       "id": "article-2",
       "description": "Editorial article image 2",
-      "imageUrl": "https://images.unsplash.com/photo-1445205170230-053b83e2b6ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmYXNoaW9uJTIwZGVzaWdufGVufDB8fHx8MTc3MjE4NDA5Nnww&ixlib=rb-4.1.0&q=80&w=800",
+      "imageUrl": "https://images.unsplash.com/photo-1445205170230-053b83e2b6ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHxmYXNoaW9uJTIwZGVzaWdufGVufDB8fHx8MTc3MjE4NDA5Nnww&ixlib=rb-4.1.0&q=80&w=800",
       "imageHint": "fashion design"
     },
     {
       "id": "article-3",
       "description": "Editorial article image 3",
-      "imageUrl": "https://images.unsplash.com/photo-1509631179647-0177331693ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2xhbW91cnxlbnwwfHx8fDE3NzIxODQwOTZ8MA&ixlib=rb-4.1.0&q=80&w=800",
+      "imageUrl": "https://images.unsplash.com/photo-1509631179647-0177331693ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHxnZGFtb3VybHxlbnwwfHx8fDE3NzIxODQwOTZ8MA&ixlib=rb-4.1.0&q=80&w=800",
       "imageHint": "fashion glamour"
+    },
+    {
+      "id": "article-4",
+      "description": "Editorial article image 4 - Halloween Takeover",
+      "imageUrl": "https://images.unsplash.com/photo-1509194671848-ef40a747fa2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHxoYWxsb3dlZW4lMjBwYXJ0eXxlbnwwfHx8fDE3NzIxODQwOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "halloween party"
     }
   ]
 }
