@@ -35,7 +35,7 @@ export default function Hero() {
           {/* Left Branding Text */}
           <div className="hidden lg:block shrink-0">
             <div className="flex flex-col items-start gap-1">
-              <span className="font-editorial text-[10px] tracking-[0.6em] text-primary font-bold uppercase">We Are</span>
+              <span className="font-editorial text-[10px] tracking-[0.6em] text-primary font-black uppercase">We Are</span>
             </div>
           </div>
 
@@ -65,7 +65,7 @@ export default function Hero() {
           {/* Right Branding Text */}
           <div className="hidden lg:block shrink-0">
             <div className="flex flex-col items-end gap-1">
-              <span className="font-editorial text-[10px] tracking-[0.6em] text-primary font-bold uppercase">Dulcedo®</span>
+              <span className="font-editorial text-[10px] tracking-[0.6em] text-primary font-black uppercase">Dulcedo®</span>
             </div>
           </div>
         </div>
@@ -104,7 +104,7 @@ export default function Hero() {
             </h3>
             
             {/* Description */}
-            <p className="text-black font-headline text-[9px] leading-[1.3] font-bold max-w-[260px] uppercase text-center mb-24">
+            <p className="text-black font-headline text-[9px] leading-[1.3] font-black max-w-[260px] uppercase text-center mb-24">
               DULCEDO® IS A CULTURE-FIRST AGENCY ELEVATING TALENT THROUGH BRAND PARTNERSHIPS, CREATIVE GROWTH, AND GLOBAL INFLUENCE.
             </p>
             
@@ -119,14 +119,14 @@ export default function Hero() {
             {/* Navigation Buttons */}
             <div className="flex flex-col items-center gap-3 w-full">
               <div className="flex gap-2.5 w-full justify-center">
-                <button className="flex items-center gap-1.5 px-5 py-2.5 border border-black/80 rounded-full text-[11px] font-medium tracking-tight hover:bg-black hover:text-primary transition-all">
+                <button className="flex items-center gap-1.5 px-5 py-2.5 border border-black/80 rounded-full text-[11px] font-black tracking-tight hover:bg-black hover:text-primary transition-all uppercase">
                   Manifesto <ChevronRight className="w-3 h-3" />
                 </button>
-                <button className="flex items-center gap-1.5 px-5 py-2.5 border border-black/80 rounded-full text-[11px] font-medium tracking-tight hover:bg-black hover:text-primary transition-all">
+                <button className="flex items-center gap-1.5 px-5 py-2.5 border border-black/80 rounded-full text-[11px] font-black tracking-tight hover:bg-black hover:text-primary transition-all uppercase">
                   History <ChevronRight className="w-3 h-3" />
                 </button>
               </div>
-              <button className="flex items-center gap-1.5 px-8 py-2.5 border border-black/80 rounded-full text-[11px] font-medium tracking-tight hover:bg-black hover:text-primary transition-all">
+              <button className="flex items-center gap-1.5 px-8 py-2.5 border border-black/80 rounded-full text-[11px] font-black tracking-tight hover:bg-black hover:text-primary transition-all uppercase">
                 Our Vision <ChevronRight className="w-3 h-3" />
               </button>
             </div>
