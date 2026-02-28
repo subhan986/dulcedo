@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -19,16 +18,16 @@ export default function FeaturedProfiles() {
   return (
     <section className="bg-background pt-16 pb-32 overflow-hidden">
       <div className="container mx-auto px-6 max-w-[1600px]">
-        {/* Exact Reference Typography Heading */}
-        <div className="relative w-full flex flex-col items-center justify-center mb-24 min-h-[25vw]">
+        {/* Exact Reference Typography Heading scaled to match categories */}
+        <div className="relative w-full flex flex-col items-center justify-center mb-24 min-h-[15vw]">
           {/* Horizontal Strike-through line */}
           <div className="absolute w-full h-[1px] bg-black/20 top-1/2 -translate-y-1/2 z-0" />
           
           <div className="relative z-10 flex flex-col items-center justify-center">
-            <span className="font-script text-[12vw] md:text-[10vw] lg:text-[8.5vw] text-black italic leading-none -mb-[0.45em] z-20 select-none">
+            <span className="font-script text-[8vw] md:text-[6.5vw] text-black italic leading-none -mb-[0.4em] z-20 select-none">
               Featured
             </span>
-            <h2 className="font-editorial font-black text-[14vw] md:text-[12vw] lg:text-[11vw] leading-none tracking-tighter uppercase text-black select-none">
+            <h2 className="font-editorial font-black text-[8vw] md:text-[6.5vw] leading-[0.8] tracking-tighter uppercase text-black select-none">
               PROFILES
             </h2>
           </div>
@@ -86,7 +85,7 @@ function ProfileCard({ profile }: { profile: any }) {
           alt={profile.name}
           fill
           className="object-cover transition-transform duration-1000 group-hover:scale-105"
-          data-ai-hint={img?.imageHint}
+          data-ai-hint={img?.imageHint || "fashion model"}
         />
       </div>
     </div>
