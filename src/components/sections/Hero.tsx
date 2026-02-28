@@ -90,7 +90,7 @@ export default function Hero() {
       </section>
 
       {/* Culture Statement Section - Merged with Hero */}
-      <section className="relative py-32 px-6 flex flex-col items-center justify-center overflow-hidden bg-[#050505]">
+      <section className="relative py-32 px-6 flex flex-col items-center justify-center bg-[#050505]">
         {/* Continued Geometry */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-10">
            <div className="absolute top-1/2 left-0 w-[100%] aspect-square border-l border-primary/20 rounded-full -translate-x-1/2" />
