@@ -97,36 +97,36 @@ export default function Hero() {
           </h2>
 
           {/* Branding Block Box - Matching the provided design */}
-          <div className="relative mx-auto w-full max-w-[400px] bg-primary pt-10 pb-16 px-6 flex flex-col items-center -mb-[350px] z-20 shadow-2xl border border-black/5">
+          <div className="relative mx-auto w-full max-w-[380px] bg-primary pt-10 pb-16 px-6 flex flex-col items-center -mb-[380px] z-20 shadow-[0_30px_60px_-15px_rgba(0,0,0,0.5)] border border-black/5">
             {/* Logo */}
-             <span className="text-5xl md:text-6xl font-black tracking-tighter text-black font-serif uppercase mb-2">
+             <h3 className="text-[52px] font-black tracking-[-0.06em] text-black font-serif uppercase mb-4 leading-none">
               DULCEDO
-            </span>
+            </h3>
             
             {/* Description */}
-            <p className="text-black font-editorial text-[9px] leading-tight tracking-widest font-black max-w-[280px] uppercase text-center mb-16">
+            <p className="text-black font-headline text-[9px] leading-[1.3] font-bold max-w-[260px] uppercase text-center mb-24">
               DULCEDO® IS A CULTURE-FIRST AGENCY ELEVATING TALENT THROUGH BRAND PARTNERSHIPS, CREATIVE GROWTH, AND GLOBAL INFLUENCE.
             </p>
             
             {/* Central Icon */}
-            <div className="relative w-24 h-24 mb-20 flex items-center justify-center">
-              <svg viewBox="0 0 100 100" className="w-full h-full text-black/80">
-                <ellipse cx="50" cy="50" rx="25" ry="40" fill="none" stroke="currentColor" strokeWidth="1" transform="rotate(20 50 50)" />
-                <ellipse cx="50" cy="50" rx="25" ry="40" fill="none" stroke="currentColor" strokeWidth="1" transform="rotate(-20 50 50)" />
+            <div className="relative w-28 h-28 mb-32 flex items-center justify-center">
+              <svg viewBox="0 0 100 100" className="w-full h-full text-black/90">
+                <ellipse cx="50" cy="50" rx="22" ry="38" fill="none" stroke="currentColor" strokeWidth="1.2" transform="rotate(15 50 50)" />
+                <ellipse cx="50" cy="50" rx="22" ry="38" fill="none" stroke="currentColor" strokeWidth="1.2" transform="rotate(-15 50 50)" />
               </svg>
             </div>
             
             {/* Navigation Buttons */}
             <div className="flex flex-col items-center gap-3 w-full">
-              <div className="flex gap-2 w-full justify-center">
-                <button className="flex items-center gap-2 px-6 py-2.5 border border-black/40 rounded-full text-[10px] font-editorial font-bold uppercase tracking-widest hover:bg-black hover:text-primary transition-all">
+              <div className="flex gap-2.5 w-full justify-center">
+                <button className="flex items-center gap-1.5 px-5 py-2.5 border border-black/80 rounded-full text-[11px] font-medium tracking-tight hover:bg-black hover:text-primary transition-all">
                   Manifesto <ChevronRight className="w-3 h-3" />
                 </button>
-                <button className="flex items-center gap-2 px-6 py-2.5 border border-black/40 rounded-full text-[10px] font-editorial font-bold uppercase tracking-widest hover:bg-black hover:text-primary transition-all">
+                <button className="flex items-center gap-1.5 px-5 py-2.5 border border-black/80 rounded-full text-[11px] font-medium tracking-tight hover:bg-black hover:text-primary transition-all">
                   History <ChevronRight className="w-3 h-3" />
                 </button>
               </div>
-              <button className="flex items-center gap-2 px-8 py-2.5 border border-black/40 rounded-full text-[10px] font-editorial font-bold uppercase tracking-widest hover:bg-black hover:text-primary transition-all">
+              <button className="flex items-center gap-1.5 px-8 py-2.5 border border-black/80 rounded-full text-[11px] font-medium tracking-tight hover:bg-black hover:text-primary transition-all">
                 Our Vision <ChevronRight className="w-3 h-3" />
               </button>
             </div>
