@@ -81,8 +81,8 @@ export default function TalentCategories() {
               <div className="container mx-auto px-6 flex justify-center">
                 <h2 
                   className={cn(
-                    "text-[12vw] md:text-[10vw] font-black font-editorial leading-[0.75] tracking-[-0.06em] transition-all duration-500 uppercase select-none mix-blend-difference text-white",
-                    hoveredIndex === idx ? "scale-105" : "scale-100"
+                    "text-[12vw] md:text-[10vw] font-black font-editorial leading-[0.75] tracking-[-0.06em] transition-all duration-500 uppercase select-none",
+                    hoveredIndex === idx ? "text-white scale-105" : "text-black scale-100"
                   )}
                 >
                   {cat.name}
