@@ -29,7 +29,7 @@ export default function Hero() {
         <div className="absolute top-1/2 left-1/2 -translate-x-[45%] -translate-y-[55%] w-[130vw] h-[130vw] border-[0.5px] border-primary/10 rounded-full rotate-45" />
       </div>
 
-      <div className="relative z-10 w-full max-w-[1400px] mx-auto flex items-center justify-center gap-8 md:gap-16 lg:gap-24">
+      <div className="relative z-10 w-full max-w-[1400px] mx-auto flex items-center justify-center gap-8 md:gap-16 lg:gap-24 translate-y-12">
         {/* Left Branding Text */}
         <div className="hidden lg:block shrink-0">
           <div className="flex flex-col items-start gap-1">
@@ -73,7 +73,7 @@ export default function Hero() {
       </div>
       
       {/* Mobile Branding Support */}
-      <div className="lg:hidden mt-10 flex items-center justify-between w-full max-w-[50vw]">
+      <div className="lg:hidden mt-20 flex items-center justify-between w-full max-w-[50vw]">
         <span className="font-editorial text-[9px] tracking-[0.4em] text-primary font-bold">EST. 2008</span>
         <span className="font-editorial text-[9px] tracking-[0.4em] text-primary font-bold uppercase">Dulcedo®</span>
       </div>
