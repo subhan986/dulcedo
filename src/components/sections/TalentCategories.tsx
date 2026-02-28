@@ -80,13 +80,13 @@ export default function TalentCategories() {
               
               <h2 
                 className={cn(
-                  "text-[7.5vw] md:text-[6vw] font-black font-editorial leading-[0.8] tracking-[-0.08em] transition-all duration-500 uppercase select-none text-center",
+                  "text-[7.5vw] md:text-[6vw] font-bold font-editorial leading-[0.8] tracking-[-0.08em] transition-all duration-500 uppercase select-none text-center",
                   hoveredIndex === idx ? "text-white scale-105" : "text-black scale-100"
                 )}
               >
                 {cat.name}
                 {cat.hasPlus && (
-                  <span className="text-[0.4em] font-black tracking-tighter align-top ml-1 text-inherit">(+)</span>
+                  <span className="text-[0.4em] font-bold tracking-tighter align-top ml-1 text-inherit">(+)</span>
                 )}
               </h2>
             </div>
@@ -95,7 +95,7 @@ export default function TalentCategories() {
 
         {/* Minimal Agency Statement */}
         <div className="mt-48 px-6 text-center max-w-[800px]">
-          <p className="text-[9px] font-black font-editorial tracking-[0.4em] uppercase leading-relaxed text-black/20">
+          <p className="text-[9px] font-bold font-editorial tracking-[0.4em] uppercase leading-relaxed text-black/20">
             DULCEDO® IS A FULL-SERVICE TALENT MANAGEMENT AGENCY OPERATING GLOBALLY FROM NEW YORK, LOS ANGELES, AND MONTREAL.
           </p>
         </div>
