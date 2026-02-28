@@ -29,7 +29,7 @@ export default function Navbar() {
 
         {/* Center Logo */}
         <Link href="/" className="absolute left-1/2 -translate-x-1/2">
-          <span className="text-2xl md:text-3xl font-light tracking-[0.3em] text-primary font-serif uppercase">
+          <span className="text-2xl md:text-3xl font-light tracking-tight text-primary font-serif uppercase">
             DULCEDO
           </span>
         </Link>
